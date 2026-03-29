@@ -16,6 +16,8 @@ Based on VirtualPanel which runs on Windows CYD_Panel provides easy implementabl
 CYD_Panel does not use the LVGL library which pretty but quite complex to use and demanding on the hardware.
 In stead CYD_Panel is built directly on the TFT_eSPI Libray by Bodmer which is also used underneath the LVGL-lib.
 
+[User_Setup](https://github.com/RuiSantosdotme/ESP32-TFT-Touchscreen/raw/main/configs/User_Setup.zip)<br>
 
+https://github.com/RuiSantosdotme/ESP32-TFT-Touchscreen/raw/main/configs/User_Setup.zip
 
   
