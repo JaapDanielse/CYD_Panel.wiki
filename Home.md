@@ -13,6 +13,18 @@ It is sold for around €12,- on AliExpress. You can find it searching "ESP32 Ar
 ### CYD_Panel
 CYD_Panel is a UI toolbox for Experiment Controle running on the Cheap Yellow Display.
 Based on VirtualPanel which runs on Windows CYD_Panel provides easy implementable display and control functionality running on a cheap and readily available development board with an abundance of functionality.
+
+CYD_Panel provides 4 screen layouts each of which can be configured selecting the available UI components: buttons, sliders, led's, displays and graphs.
+This, of course, limits the 
+
+### Remote
+Using a secondary library, CYD_Panel_ESPNow, CYD_Panel can be used as remote display and control of a remote ESP32 or ESP8266.
+Apart from including the CYD_Panel_ESPNow library de same simple interaction that CYD_panel uses can be applied.
+
+### Example Code
+To give you an idea of the simplicity of the coding this basic example of a button displaying a word on the 
+
+
 CYD_Panel does not use the LVGL library which pretty but quite complex to use and demanding on the hardware.
 In stead CYD_Panel is built directly on the TFT_eSPI Libray by Bodmer which is also used underneath the LVGL-lib.
 
