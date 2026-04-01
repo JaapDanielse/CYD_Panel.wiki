@@ -1,0 +1,1 @@
+**Controls panel reset and layout choice**<br>
