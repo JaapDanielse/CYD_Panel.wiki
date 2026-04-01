@@ -8,6 +8,7 @@ When clicked the displays generate a void event on their channel which can be us
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
 **Send**
+|Type|Description|
 |:---------|:-----------------------|
 |bool| Controls Display visibility. |
 |string| Sets visible and changes display text. |
