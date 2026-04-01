@@ -1,0 +1,1 @@
+**Controls visibility, text, color, background color, range and initial value of sliders on the main panel**
