@@ -25,4 +25,6 @@
 ## 2 Configuring TFT_eSPI
 ### Download User_Setup.h
 
+[User_Setup](https://github.com/RuiSantosdotme/ESP32-TFT-Touchscreen/raw/main/configs/User_Setup.zip)<br>
 
+https://github.com/RuiSantosdotme/ESP32-TFT-Touchscreen/raw/main/configs/User_Setup.zip
