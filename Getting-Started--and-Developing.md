@@ -1,5 +1,7 @@
 # Creating a panel for your experiment
-Much of this tutorial is derived from [cheap-yellow-display-esp32-2432s028R](https://randomnerdtutorials.com/cheap-yellow-display-esp32-2432s028r/)
+Much of this tutorial is derived from https://randomnerdtutorials.com/cheap-yellow-display-esp32-2432s028r/<br>
+They created an abundance of CYD and other tutorials.<br>
+
 
 
 ## 1. Installing Arduino Libraries
