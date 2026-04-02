@@ -1,5 +1,5 @@
 # Creating a panel for your experiment
-## Installing Arduino Libraries
+## 1. Installing Arduino Libraries
 ### Installing the TFT_eSPI library
 
 
