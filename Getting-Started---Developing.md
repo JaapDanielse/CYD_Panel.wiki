@@ -3,9 +3,12 @@
 ### Installing the TFT_eSPI library
 * Open your Arduino IDE and go to Sketch > Include Library > Manage Libraries.
 * In the Library Manager search for TFT_eSPI.
-* Select the ****TFT_eSPI**** library __by Bodmer__ and install it.
+* Select the ****TFT_eSPI**** library _by Bodmer_ and press install.
 
 ### Installing the XPT2046_Touchscreen library
+* Open your Arduino IDE and go to Sketch > Include Library > Manage Libraries.
+* In the Library Manager search for XPT2046_Touchscreen.
+* Select the ****XPT2046_Touchscreen**** library _by Paul Stoffregen_ and press install.
 
 ### Installing the CYD_Panel library
 * Download the ****CYD_Panel**** release zip from the latest release:
