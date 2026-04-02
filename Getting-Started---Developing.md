@@ -1,4 +1,6 @@
 # Creating a panel for your experiment
+
+
 ## 1. Installing Arduino Libraries
 ### Installing the TFT_eSPI library
 * Open your Arduino IDE and go to Sketch > Include Library > Manage Libraries.
@@ -20,7 +22,7 @@
 * In the Arduino IDE select: Sketch->Include Library->Add .ZIP Library...
 * Select CYD_Panel_ESPNow_V'x'.zip from your download location.
 
-
-
+## 2 Configuring TFT_eSPI
+### Download User_Setup.h
 
 
