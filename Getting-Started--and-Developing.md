@@ -45,32 +45,32 @@ Please play around with the demo to get a feel of what CYD_Panel can do.
 
 # Programming
 The main idea of CYD_Panel is to keep things as simple as possible but at the same time create enough possibilities.
-There are basically two functions supported by the library: Send data to the panel and receive data from the panel.<br>
-<br>
-## Include and Init
+There are basically two functions supported by the library: Send data to the panel and receive data from the panel.
+
+### Include and Init
 Put an `#include `"CYD_Panel.h"` statement in top of the source of your program to include the library into your program.
-Now you need to initialize the library port object by adding `Panel.begin();` in the `Setup()` section.<br>
-<br>
-## Channels
+Now you need to initialize the library port object by adding `Panel.begin();` in the `Setup()` section.
+
+### Channels
 To tell the panel what to do a set of channels to each of the controls is provided.<br>
 You will find a page for each channel and a specification of the data you can send over the channel.<br>
 Each Panel has its own set of (reserved) channels. In the pages describing each panel you will find a list.<br> 
-The channels are also listed in the wiki sidebar.<br>
-<br>
-**Sending data to the panel**<br>
+The channels are also listed in the wiki sidebar.
+
+### Sending data to the panel
 The function call for sending data tot the panel is Panel.send(). This function has overloads for different types of send. Listed for each channel.
-A secondary function sendf() is provided to handle (printf) formatted strings. This is convenient for Display data where often text and (multiple) variables are mixed.<br>
-<br>
-**Receiving data from the panel**<br>
+A secondary function sendf() is provided to handle (printf) formatted strings. This is convenient for Display data where often text and (multiple) variables are mixed.
+
+### Receiving data from the panel
 To get data from the panel the `Panel.Receive()` function must be called regularly. Preferably from `loop()`.
 As a result of panel actions (button click, slider move) the panel generates events.
 These events are sent to the `PanelCallback()` function in your Arduino code. This Callback receives the channel-Id as parameter.<br>
 Within the panel there is a variable type and set of variables from which you can retrieve the data sent. 
 In most cases there is no need to check the type because there is only one possible type (button click: void, slider move: int).
 But if needed the type can be checked by  comparing the `Panel.vpr_type` variable to one of the defined type names (see: [Panel Variables]<br>
-In handling the event using a switch function on the event (channel) is very efficient.<br>
+In handling the event using a switch function on the event (channel) is very efficient.
 
-**Code example**<br> 
+### Code example<br> 
 As an illustration the code needed to set a basic program using the panel as controller.<br>
 
 ```C
@@ -105,7 +105,7 @@ void PanelCallback(CYD_channel event) { // panel events are sent here
   }
 }
 ```
-
+Best 
 
 
 
