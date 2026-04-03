@@ -20,16 +20,21 @@
 
 ## 2 Configuring TFT_eSPI
 ### Download User Setup
-The TFT_eSPI library must be configured to match the processor, display and pinning used.
-This is set in the TFT_eSPI User_Setup.h file. 
+The TFT_eSPI library must be configured to match the processor, display and pinning used.<br>
+This is set in the TFT_eSPI User_Setup.h file.<br>
 For the Cheap Yellow Display you can download this pre-configured User_Setup.h file [CYD_Panel User_Setup.h.zip](https://github.com/user-attachments/files/26456507/CYD_Panel.User_Setup.h.zip)
 
 ### Find the library directory
+Locate the ...\Arduino\libraries\TFT_eSPI folder. This is (in most cases) inside your user\Documents folder.
+Open the TFT_eSPI folder.
+
+### Replace the original User_Setup.h
+The User_Setup.h is located directly within the ...\Arduino\libraries\TFT_eSPI\ folder.
+Open the User_Setup.h.zip and copy the User_Setup.h file to the TFT_eSPI folder.
+This will prompt you to overwrite the existing User_Setup.h
+
+
 
 Much of this tutorial is derived from: https://randomnerdtutorials.com/cheap-yellow-display-esp32-2432s028r/<br>
 Made by **RandomNerdTutorials.com** They created an abundance of excellent electronics project tutorials including CYD.<br>
 They inspired me and helped me get started on CYD and ESP-NOW. Do check them out!<br>
-
-[CYD_Panel User_Setup.h.zip](https://github.com/user-attachments/files/26456507/CYD_Panel.User_Setup.h.zip)
-[Load TFT_eSPI.bmp](https://github.com/user-attachments/files/26456626/Load.TFT_eSPI.bmp)
-<img width="388" height="382" alt="Load TFT_eSPI" src="https://github.com/user-attachments/assets/eba8f8b0-5291-44bd-a16e-26bab35ec6e7" />
