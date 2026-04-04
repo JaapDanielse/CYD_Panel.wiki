@@ -64,7 +64,9 @@ Best
 
 
 
-
+Much of this tutorial is derived from: https://randomnerdtutorials.com/cheap-yellow-display-esp32-2432s028r/<br>
+Made by **RandomNerdTutorials.com** They created an abundance of excellent electronics project tutorials including CYD.<br>
+They inspired me and helped me get started on CYD and ESP-NOW. Do check them out!<br>
 
 
 
