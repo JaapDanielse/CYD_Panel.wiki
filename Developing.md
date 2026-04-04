@@ -64,14 +64,30 @@ I admit it is not much and it's not very pretty, but it only took me a few minut
 
 ## Best practices
 I found that starting with the basics of whatever experiment you want to do is often easier using just the Serial Monitor. Once you have this running adding control using the panel is straight forward.
-As an example this color mixer using the CYD built-in RGB-Led. I don't know why the led was added to the CYD it's bit of a strange addition.
-But it makes a nice example. 
+As an example this basic example using the built-in RGB led.
 
 ```C
+void setup() 
+{
+  pinMode( 4, OUTPUT); // Red 
+  pinMode(16, OUTPUT); // Green 
+  pinMode(17, OUTPUT); // Blue
+}
 
+void loop()
+{
+  int red = 0;
+  int green = 0;
+  int blue = 0;
 
+  for (int i=0; i<255; i++)
+  {
+  }
+  analogWrite(  4, Red);
+  analogWrite( 16, Green);
+  analogWrite( 17, Blue);
 
-
+}
 
 ```
 
