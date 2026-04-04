@@ -3,7 +3,7 @@ The main idea of CYD_Panel is to keep things as simple as possible but at the sa
 There are basically two functions supported by the library: Send data to the panel and receive data from the panel.
 
 ### Include and Init
-Put an `#include `"CYD_Panel.h"` statement in top of the source of your program to include the library into your program.
+Put an `#include "CYD_Panel.h"` statement in top of the source of your program to include the library into your program.
 Now you need to initialize the library port object by adding `Panel.begin();` in the `Setup()` section.
 
 ### Channels
@@ -60,13 +60,121 @@ void PanelCallback(CYD_channel event) { // panel events are sent here
   }
 }
 ```
-Best 
+I admit it is not much and it's not very pretty, but it only took me a few minutes to write this.
+
+## Best practices
+I found that starting with the basics of whatever experiment you want to do is often easier using just the Serial Monitor. Once you have this running adding control using the panel is straight forward.
+As an example this color mixer using the CYD built-in RGB-Led. I don't know why the led was added to the CYD it's bit of a strange addition.
+But it makes a nice example. 
+
+```C
 
 
 
-Much of this tutorial is derived from: https://randomnerdtutorials.com/cheap-yellow-display-esp32-2432s028r/<br>
-Made by **RandomNerdTutorials.com** They created an abundance of excellent electronics project tutorials including CYD.<br>
+
+
+```
+
+
+
+```C
+#include "CYD_Panel.h"
+
+const uint8_t RedPin   =  4; // define the RGB led pins
+const uint8_t GreenPin = 16; 
+const uint8_t BluePin  = 17;
+
+uint8_t Red = 0; // 
+uint8_t Blue = 0;
+uint8_t Green = 0;
+
+bool Power = false; // Power status
+
+//-----------------------------------------------------------------------------
+void setup() 
+{
+  Panel.begin(); // start the panel 
+  pinMode(RedPin, OUTPUT); // set the RGB Led pins as output
+  pinMode(GreenPin, OUTPUT);
+  pinMode(BluePin, OUTPUT);
+}
+
+//-----------------------------------------------------------------------------
+void loop() 
+{
+  Panel.receive(); // handle panel events form the panel (must be in the loop)
+}
+
+//-----------------------------------------------------------------------------
+void PanelCallback(CYD_channel event) 
+{ 
+  switch (event) // switch on the events
+  {
+    case PanelConnected:
+      Panel.send(ApplicationName,"RGB Led Control"); // Set the application name
+      Panel.send(Button_12,"on/off"); // set the text on button 12
+      Panel.send(Led_12, _Color, _BLACK); // set led 12 (button 12)
+      Panel.send(Slider_1, _MaxValue, 255); // set slider 1 max value
+      Panel.send(Slider_1, _BackColor, _RED); // set slider 1 back color (looks pretty)
+      Panel.send(Slider_1,"Red"); // set slider 1 text (and make it visible)
+      Panel.send(Slider_2, _MaxValue, 255); // ...
+      Panel.send(Slider_2, _BackColor, _GREEN); 
+      Panel.send(Slider_2,"Green");
+      Panel.send(Slider_3, _MaxValue, 255);
+      Panel.send(Slider_3, _BackColor, _BLUE);
+      Panel.send(Slider_3,"Blue");
+     break;
+
+    case Button_12:
+      Power = !Power; // toggle power
+     break;
+    case Slider_1:
+      Red = Panel.cydr_int; // get the slider value for red
+      break;
+    case Slider_2:
+      Green = Panel.cydr_int; // get the slider value for green
+      break;
+    case Slider_3:
+      Blue = Panel.cydr_int; // get the slider value for blue
+      break;
+
+    default: break;
+  }
+
+  // this gets executed for all events
+
+  Panel.sendf(Display_2, "Red: %03d       Green: %03d       Blue: %03d ", Red, Green, Blue );
+  
+  if(Power)
+  { // Power is on
+    Panel.send(Led_12, _Color, _YELLOW); // set led 12 to yellow
+    analogWrite(RedPin, 255-Red); // output to the led pins (255 is off)
+    analogWrite(BluePin, 255-Blue);
+    analogWrite(GreenPin, 255-Green);
+  }
+  else
+  { // power is off
+    Panel.send(Led_12, _Color, _BLACK); // 
+    analogWrite(RedPin, 255); // turn the rgb led off (255 is off)
+    analogWrite(BluePin, 255);
+    analogWrite(GreenPin, 255);
+  }
+}
+```
+
+## See also:
+
+
+
+
+
+
+
+Getting started with the CYD_Panel project I have learned a lot from the excellent tutorials on **RandomNerdTutorials.com** https://randomnerdtutorials.com<br>
+They created an abundance of excellent electronics related project tutorials on a broad scope of topics including CYD.<br>
 They inspired me and helped me get started on CYD and ESP-NOW. Do check them out!<br>
+
+
 
 
 
