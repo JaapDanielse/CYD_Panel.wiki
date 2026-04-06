@@ -12,9 +12,9 @@ It is sold for around €12,- on AliExpress. You can find it searching "ESP32 Ar
 
 ### CYD_Panel
 CYD_Panel is a UI toolbox for Experiment Controle running on the Cheap Yellow Display.
-Based on VirtualPanel which runs on Windows CYD_Panel provides easy implementable display and control functionality running on a cheap and readily available development board with an abundance of functionality.
+Based on VirtualPanel, which runs on Windows, CYD_Panel provides easy implementable display and control functionality running on a cheap and readily available development board with an abundance of functionality.
 
-CYD_Panel provides 4 screen layouts each of which can be configured selecting the available UI components: buttons, sliders, led's, displays and graphs.
+CYD_Panel provides 4 predefined screen layouts each of which can be configured selecting the available UI components: buttons, sliders, led's, displays and graphs. Next to this there is a monitor screen with 6 extra displays for monitoring and debug purposes. 
 This, of course, limits the 
 
 ### Remote
