@@ -13,7 +13,7 @@ The ESP32-Wroom has two cores and supports Wifi and Bluetooth.
 It is sold for around €12,- on AliExpress. You can find it searching "ESP32 Arduino LVGL".<br>
 <br>
 <img width="611" height="177" alt="CYD_Front and Back" src="https://github.com/user-attachments/assets/29ce9f52-3461-482f-a51b-46a43aab366c" /><br>
-_Several CYD-like boards are sold. To avoid porblems, is the board, CYD_Panel has been developed for._<br>
+_Several CYD-like boards are sold. To avoid problems, is the board, CYD_Panel has been developed for._<br>
 
 ### CYD_Panel
 CYD_Panel is a UI toolbox for Experiment Controle running on the Cheap Yellow Display.
