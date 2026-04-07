@@ -10,7 +10,7 @@ CYD_Panel is a UI toolbox running on the Cheap Yellow Display for experiment con
 ### Cheap Yellow Display
 The Cheap Yellow Display is a board containing an ESP-Wroom-32 and a 2.8 inch TFT panel with touch screen.
 The ESP32-Wroom has two cores and supports Wifi and Bluetooth.
-It is sold for around €12,- on AliExpress. You can find it searching "ESP32 Arduino LVGL".
+It is sold for around €12,- on AliExpress. You can find it searching "ESP32 Arduino LVGL".<br>
 <br>
 <img width="611" height="177" alt="CYD_Front and Back" src="https://github.com/user-attachments/assets/29ce9f52-3461-482f-a51b-46a43aab366c" /><br>
 _Multiple versions are being sold. This is the one CYD_Panel has been developed for._<br>
@@ -20,21 +20,34 @@ CYD_Panel is a UI toolbox for Experiment Controle running on the Cheap Yellow Di
 Based on VirtualPanel, which runs on Windows, CYD_Panel provides easy implementable display and control functionality running on a cheap and readily available development board with an abundance of functionality.
 
 CYD_Panel provides 4 predefined screen layouts each of which can be configured selecting the available UI components: buttons, sliders, led's, displays and graphs. Next to this there is a monitor screen with 6 extra displays for monitoring and debug purposes. 
-This, of course, limits the 
+
+<img height="180" alt="CYD-Panel Layout_1 Buttons" src="https://github.com/user-attachments/assets/b4b79dc3-3fd6-44d3-9007-f6f2f21143c6" />
+<img height="180" alt="CYD-Panel_Layout_2 Buttons" src="https://github.com/user-attachments/assets/fab634f3-de44-42bf-94a0-f3db2c4b678f" />
+<img height="180" alt="CYD-Panel Layout_3 Buttons" src="https://github.com/user-attachments/assets/d0a67ea9-9277-4a2c-bba9-e0aefc1a9432" />
+<img height="180" alt="CYD-Panel Layout_4 Buttons" src="https://github.com/user-attachments/assets/2cdd1055-f415-4d56-97ae-c38c64be84a7" />
+<br>
+<img height="180" alt="CYD-Panel Layout_1 Sliders" src="https://github.com/user-attachments/assets/9da3e41d-e7ce-46d4-bd29-1f4e9b484115" />
+<img height="180" alt="CYD-Panel_Layout_2 Sliders" src="https://github.com/user-attachments/assets/cb8667c0-5326-484a-a737-2e4d68dac38c" />
+<img height="180" alt="CYD-Panel Layout_3 Sliders" src="https://github.com/user-attachments/assets/8560805c-2a06-46c3-aa20-b54f4f0f4ce5" />
+<img height="180" alt="CYD-Panel Layout_4 Sliders" src="https://github.com/user-attachments/assets/37c591a0-dab5-451f-a2d4-2cd119522042" />
+<br>
+<br>
+This of course limits possibilities but it enables setting up quick control over your experiment without the need for breadboard wiring.<br> 
 
 ### Remote
-Using a secondary library, CYD_Panel_ESPNow, CYD_Panel can be used as remote display and control of a remote ESP32 or ESP8266.
-Apart from including the CYD_Panel_ESPNow library de same simple interaction that CYD_panel uses can be applied.
+Using a secondary library, CYD_Panel_ESPNow, CYD_Panel can be setup as remote display and control of a remote ESP32 or ESP8266.<br>
+Apart from including the CYD_Panel_ESPNow library de same simple interaction that CYD_panel uses can be used.<br>
+There is no need to configure IP- or MAC addresses. The remote device will automatically connect and pair with the CYD_Panel.<br>
+This allows you to turn your CYD_Panel into a remote control and display for your application.<br>
 
 ### Example Code
-To give you an idea of the simplicity of the coding this basic example of a button displaying a word on the 
+To give you an idea of the simplicity of the coding this basic example of a button displaying text on one of the displays. 
 
 
-CYD_Panel does not use the LVGL library which pretty but quite complex to use and demanding on the hardware.
+
+
+
+CYD_Panel does not use the LVGL library which is pretty but quite complex to use and demanding on the hardware.
 In stead CYD_Panel is built directly on the TFT_eSPI Libray by Bodmer which is also used underneath the LVGL-lib.
-
-[User_Setup](https://github.com/RuiSantosdotme/ESP32-TFT-Touchscreen/raw/main/configs/User_Setup.zip)<br>
-
-https://github.com/RuiSantosdotme/ESP32-TFT-Touchscreen/raw/main/configs/User_Setup.zip
 
   
