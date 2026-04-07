@@ -11,6 +11,9 @@ CYD_Panel is a UI toolbox running on the Cheap Yellow Display for experiment con
 The Cheap Yellow Display is a board containing an ESP-Wroom-32 and a 2.8 inch TFT panel with touch screen.
 The ESP32-Wroom has two cores and supports Wifi and Bluetooth.
 It is sold for around €12,- on AliExpress. You can find it searching "ESP32 Arduino LVGL".
+<br>
+<img width="611" height="177" alt="CYD_Front and Back" src="https://github.com/user-attachments/assets/29ce9f52-3461-482f-a51b-46a43aab366c" /><br>
+_Multiple versions are being sold. This is the one CYD_Panel has been developed for._<br>
 
 ### CYD_Panel
 CYD_Panel is a UI toolbox for Experiment Controle running on the Cheap Yellow Display.
