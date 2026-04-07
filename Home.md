@@ -5,7 +5,8 @@
 
 [Getting Started](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing#getting-started)<br>
 
-CYD_Panel is a UI toolbox running on the Cheap Yellow Display for experiment control and display.
+CYD_Panel a Cheap Yellow Display UI toolbox for experiment control and display.<br>
+It is a quick and dirty user interface for experiments and prototyping, avoiding breadboard wiring to setup basic controls and display.<br>
 
 ### Cheap Yellow Display
 The Cheap Yellow Display is a board containing an ESP-Wroom-32 and a 2.8 inch TFT panel with touch screen.
@@ -39,13 +40,44 @@ Using a secondary library, CYD_Panel_ESPNow, CYD_Panel can be setup as remote di
 Apart from including the CYD_Panel_ESPNow library de same simple interaction that CYD_panel uses can be used.<br>
 There is no need to configure IP- or MAC addresses. The remote device will automatically connect and pair with the CYD_Panel.<br>
 This allows you to turn your CYD_Panel into a remote control and display for your application.<br>
-
+```C
 ### Example Code
 To give you an idea of the simplicity of the coding this basic example of a button displaying text on one of the displays. 
 
+include “CYD_Panel.h” // includes the CYD_Panel libray
 
+bool switch = false; // Global Boolean (true/false) variable
 
+void setup() 
+{
+  Panel.begin(); // Start the CYD_Panel
+}
 
+void loop() 
+{
+  Panel.receive() // added in the loop to catch panel events (e.g. Button pressed)
+}
+
+void PanelCallback(CYD_Channel event) 
+{ // panel events are sent here
+  switch(event) 
+  { // the switch is used to detect what has happend
+    case PanelConnected: // the pannel is connected, we can configure it 
+      Panel.send(Button_1, “on/off“); // write “on/off” to button_1 and make it visible
+      break; // no more config needed for now
+
+    case Button_1: // Button_1 has been pressed
+      switch = !switch; // set the switch variable to what it was not (true>false / false>true)
+      if(switch) // if switch is true
+        Panel.send(Display_1, “switch on”); // send “switch on” to Dispay_1
+      else // if switch is false
+        Panel.send(Display_1, “switch off”); // send “switch off” to Dispay_1
+      break; // that is all for the Button_1 pressed action
+ 
+     default: break; // if anything else comes in from the panel, do nothing
+  }
+}
+```
 
 CYD_Panel does not use the LVGL library which is pretty but quite complex to use and demanding on the hardware.
 In stead CYD_Panel is built directly on the TFT_eSPI Libray by Bodmer which is also used underneath the LVGL-lib.
