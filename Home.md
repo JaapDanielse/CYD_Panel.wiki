@@ -59,8 +59,8 @@ void loop()
   Panel.receive() // added in the loop to catch panel events (e.g. Button pressed)
 }
 
-void PanelCallback(CYD_Channel event) 
-{ // panel events are sent here
+void PanelCallback(CYD_Channel event) // panel events are sent here
+{
   switch(event) 
   { // the switch is used to detect what has happend
     case PanelConnected: // the pannel is connected, we can configure it 
