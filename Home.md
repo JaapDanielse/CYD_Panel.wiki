@@ -43,7 +43,7 @@ This allows you to turn your CYD_Panel into a remote control and display for you
 
 ### Example Code
 To give you an idea of the simplicity of the coding this basic example of a button displaying text on one of the displays.<br>
-<br>
+
 ```C
 include “CYD_Panel.h” // includes the CYD_Panel libray
 
@@ -79,7 +79,6 @@ void PanelCallback(CYD_Channel event)
   }
 }
 ```
-
 CYD_Panel does not use the LVGL library which is pretty but quite complex to use and demanding on the hardware.
 In stead CYD_Panel is built directly on the TFT_eSPI Libray by Bodmer which is also used underneath the LVGL-lib.
 
