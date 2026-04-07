@@ -40,10 +40,11 @@ Using a secondary library, CYD_Panel_ESPNow, CYD_Panel can be setup as remote di
 Apart from including the CYD_Panel_ESPNow library de same simple interaction that CYD_panel uses can be used.<br>
 There is no need to configure IP- or MAC addresses. The remote device will automatically connect and pair with the CYD_Panel.<br>
 This allows you to turn your CYD_Panel into a remote control and display for your application.<br>
-```C
-### Example Code
-To give you an idea of the simplicity of the coding this basic example of a button displaying text on one of the displays. 
 
+### Example Code
+To give you an idea of the simplicity of the coding this basic example of a button displaying text on one of the displays.<br>
+<br>
+```C
 include “CYD_Panel.h” // includes the CYD_Panel libray
 
 bool switch = false; // Global Boolean (true/false) variable
