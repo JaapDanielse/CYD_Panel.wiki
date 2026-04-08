@@ -14,13 +14,12 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets button visible. |
+|bool| Sets button visibility|
 |string| Sets visible and changes button name text. |
-|_Color| Changes text color. |
-|_BackColor| Changes button color. |
-|_Font| Changes text size. |
+|[_Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
+|[_BackColor](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes button color. |
+|[_Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes text size. |
 
-`*` Default
 
 **Receive** 
 
