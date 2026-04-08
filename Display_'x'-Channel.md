@@ -1,9 +1,9 @@
 **Controls visibility, text, text size, color and background color on the main panel**<br>
 Depending on the layout the main panel has 4 to 10 (text) display (Display_1 - Display_10).<br>
 The displays on the right side can be used over the full width of the display pane.<br>
-The displays on the left side ave a width of half that size and, when visible, overlap the displays on the right size.<br>
+The displays on the left side have a width of half that size and, when visible, overlap the displays on the right side.<br>
 <br>
-When clicked the displays generate a void event on their channel which can be used to take desired actions.<br>
+When clicked the visible displays generate a void event on their channel which can be used to take desired actions.<br>
 
 _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Main-Panel)_
 
