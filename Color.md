@@ -17,17 +17,18 @@ Color special strings can be used to set _Color and _BackColor on Display, Butto
 | _BROWN|$\color{#a70}{\textsf{█}}$|
 | _WHITE|$\color{#fff}{\textsf{█}}$|
 
+```C
+...
+Panel.send(Button_1, _Color, _PINK);
+Panel.send(Button_1, _BackColor, _GREEN);
+...
+```
+
+
+
+
 ### See also:
-  * [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
-  * [PanelColor](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelColor-Channel)
-  * [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
-  * [Button_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Button_'x'-Channel)
-  * [Led_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Led_'x'-Channel)
-  * [GraphDrawLine](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawLine-Channel)
-  * [GraphDrawPixel](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphDrawPixel-Channel)
-  * [GraphText](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphText-Channel)
-  * [GraphValue_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphValue_'x'-Channel)
-  * [GraphLabel_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/GraphLabel_'x'-Channel)
+
 
 
 
