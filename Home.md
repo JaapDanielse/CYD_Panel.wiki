@@ -80,6 +80,9 @@ void PanelCallback(CYD_Channel event) // panel events are sent here
 }
 ```
 CYD_Panel does not use the LVGL library which is pretty but quite complex to use and demanding on the hardware.<br>
-In stead CYD_Panel is built directly on the TFT_eSPI Libray by Bodmer which is also used underneath the LVGL-lib.
+In stead CYD_Panel is built directly on the TFT_eSPI Libray by Bodmer which is also used underneath the LVGL-lib.<br>
 
-  
+### See also:
+[Getting Started](https://github.com/JaapDanielse/CYD_Panel/wiki/Getting-Started#getting-started)<br>
+[Developing](https://github.com/JaapDanielse/CYD_Panel/wiki/Developing#programming)<br>
+
