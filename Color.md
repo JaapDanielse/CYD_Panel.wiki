@@ -5,7 +5,6 @@ Color special strings can be used to set _Color and _BackColor on Display, Butto
 | _BLACK|$\color{#000}{\textsf{█}}$|
 | _GRAY|$\color{#999}{\textsf{█}}$|
 | _PURPLE|$\color{#909}{\textsf{█}}$|
-| _DPURPLE***|$\color{#707}{\textsf{█}}$|
 | _PINK|$\color{#f0f}{\textsf{█}}$|
 | _LBLUE***|$\color{#8cf}{\textsf{█}}$|
 | _BLUE|$\color{#55f}{\textsf{█}}$|
@@ -17,6 +16,8 @@ Color special strings can be used to set _Color and _BackColor on Display, Butto
 | _BROWN|$\color{#a70}{\textsf{█}}$|
 | _WHITE|$\color{#fff}{\textsf{█}}$|
 
+
+### Example:
 ```C
 ...
 Panel.send(Button_1, _Color, _PINK);
