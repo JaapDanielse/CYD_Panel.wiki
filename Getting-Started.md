@@ -43,4 +43,7 @@ This will prompt you if you want to replace the existing User_Setup.h. Select re
 If all is well you CYD_Panel is uploaded and started on your Cheap Yellow Display.<br>
 Please play around with the demo to get a feel of what CYD_Panel can do.
 
-Next step is developing your own panel application: See: [Developing](https://github.com/JaapDanielse/CYD_Panel/wiki/Developing)
+Next step is developing your own panel application: 
+
+### See also: 
+[Developing](https://github.com/JaapDanielse/CYD_Panel/wiki/Developing)<br>
