@@ -12,9 +12,9 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |bool| Controls Display visibility. |
 |string| Sets visible and changes display text. |
-|[_Color]| Changes text color. |
-|[_BackColor]| Changes background color. |
-|[Text size]| Changes text size. |
+|_Color| Changes text color. |
+|_BackColor| Changes background color. |
+|_Font| Changes text size. |
 
 **Receive** 
 
