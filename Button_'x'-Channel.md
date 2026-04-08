@@ -32,10 +32,12 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 ### Example:
 
 ```C
-Panel.send(Button_1, _Font, _SMALL); 
-Panel.send(Button_1, "on\noff"); 
-Panel.send(Button_1, _Color,  _YELLOW); 
-Panel.send(Button_1, _BackColor, _RED); 
+...
+  Panel.send(Button_1, _Font, _SMALL); 
+  Panel.send(Button_1, "on\noff"); 
+  Panel.send(Button_1, _Color,  _YELLOW); 
+  Panel.send(Button_1, _BackColor, _RED); 
+...
 
 PanelCallback(vp_channel event) { 
   switch (event) { 
