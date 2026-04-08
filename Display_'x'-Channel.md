@@ -12,9 +12,9 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |bool| Controls Display visibility. |
 |string| Sets visible and changes display text. |
-|_Color| Changes text color. |
-|_BackColor| Changes background color. |
-|_Font| Changes text size. |
+|[_Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
+|[_BackColor](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes background color. |
+|[_Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes text size. |
 
 **Receive** 
 
@@ -27,6 +27,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 
 ```C
+
 void InitPanel() {
 Panel.send(Display_1, _Color, _BLACK); 
 Panel.send(Display_1, _BackColor, _YELLOW); 
@@ -34,7 +35,6 @@ Panel.send(Display_1, _Font, _SMALL);
 Panel.sendf(Display_1, "Sensor value: %d//%d", SensorValue, ValueCount ); 
 Panel.send(Display_2, "Click me!"); 
 }
-...
 
 PanelCallback(vp_channel event) { 
   switch (event) {
