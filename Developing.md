@@ -193,22 +193,30 @@ void PanelCallback(CYD_channel event)
 }
 ```
 
+## Example Sketches
+Included in the CYD_Panel library is a set of example sketches showing you how to use the different controls.<br>
+There is also a demo sketch, a bit more complex, but showing you all of the Panel's the features including resetting the pannel and switching Layout.<br>
+
 ## Type definitions
 Because types like `int` differ from board to board I tend to use the formal types like `int16_t`.<br>
 In many cases a cast is used to pass a value to the panel.<br>
 In this case `Panel.send(_Graph_1, _MaxValue, (int16_t) 100);`  the value 100 would become an `int` which is on ESP32 and ESP8266 an `int32_t`.<br>
+Hence the cast to `int16_t`.<br>
+
+## Quick Ref
+There is a [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide) (4 pages with the essential data) to help you find what you need to interact with the panel.<br>
+
+## Panel Layout Forms
+I often have a need to sketch out the layout of the controls I need to use.<br>
+For this I created a set of forms covering each of the layouts.<br> 
+
 
 ## See also:
-[Quick Reference Guid](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)<br>
+[Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)<br>
 [RandomNerdTutorials](https://randomnerdtutorials.com)<br>
 Getting started with the CYD_Panel project I have learned a lot from the excellent tutorials on **RandomNerdTutorials.com**<br>
 They created an abundance of well written electronics related project tutorials on a broad scope of topics including CYD.<br>
 They inspired me and helped me get started on CYD and ESP-NOW. Do check them out!<br>
-
-
-
-
-
 
 
 
