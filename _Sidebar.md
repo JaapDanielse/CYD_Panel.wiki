@@ -12,7 +12,7 @@
   * [Led_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Led_'x'-Channel)
   * [Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel)
   * [Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
-
+* Monitor Panel Channels
 * [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)
 * [Monitor Panel Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel-Controls)
 * Monitor Panel Channels
