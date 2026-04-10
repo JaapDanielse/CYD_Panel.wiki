@@ -10,8 +10,8 @@
 
 ## Rolling Graph (D)
 
-## ## Static Graph (E)
+## Static Graph (E)
 
-## ## Calculator (F)
+## Calculator (F)
 
-## ## RGB Led Control (G)
+## RGB Led Control (G)
