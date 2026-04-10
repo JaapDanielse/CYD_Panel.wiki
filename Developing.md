@@ -203,13 +203,11 @@ In many cases a cast is used to pass a value to the panel.<br>
 In this case `Panel.send(_Graph_1, _MaxValue, (int16_t) 100);`  the value 100 would become an `int` which is on ESP32 and ESP8266 an `int32_t`.<br>
 Hence the cast to `int16_t`.<br>
 
-## Quick Ref
+## Quick Ref and Panel Layout Forms
 There is a [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide) (4 pages with the essential data) to help you find what you need to interact with the panel.<br>
 
-## Panel Layout Forms
 I often have a need to sketch out the layout of the controls I need to use.<br>
-For this I created a set of forms covering each of the layouts.<br> 
-
+For this I created a set of forms covering each of the layouts. You will find them on the Quick ref page.<br> 
 
 ## See also:
 [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)<br>
