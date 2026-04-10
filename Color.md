@@ -1,4 +1,4 @@
-Color special strings can be used to set _Color and _BackColor on Display, Button, Led and Graph<br>
+Color names can be used to set _Color and _BackColor on Display, Button, Led and Graph<br>
 
 |Color name|Color|
 |:----------|:-----:|
