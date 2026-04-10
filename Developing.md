@@ -67,31 +67,46 @@ I found that starting with the basics of whatever experiment you want to do is o
 As an example this basic example using the built-in RGB led.
 
 ```C
+const int RedPin   =  4;
+const int GreenPin = 16;
+const int BluePin  = 17;
+
 void setup() 
 {
-  pinMode( 4, OUTPUT); // Red 
-  pinMode(16, OUTPUT); // Green 
-  pinMode(17, OUTPUT); // Blue
+  Serial.begin(115200);
+
+  pinMode( RedPin,   OUTPUT);
+  pinMode( GreenPin, OUTPUT); 
+  pinMode( BluePin,  OUTPUT);
 }
 
 void loop()
 {
-  int red = 0;
-  int green = 0;
-  int blue = 0;
 
-  for (int i=0; i<255; i++)
+  for(int i=0; i<255; i++)
   {
+    analogWrite( RedPin, i); // from red
+    analogWrite( GreenPin, 255-i); // to green
+    delay(20);
   }
-  analogWrite(  4, Red);
-  analogWrite( 16, Green);
-  analogWrite( 17, Blue);
 
+  for(int i=0; i<255; i++)
+  {
+    analogWrite( GreenPin, i); // from green
+    analogWrite( BluePin, 255-i); // to blue
+    delay(20);
+  }
+
+  for(int i=0; i<255; i++)
+  {
+    analogWrite( BluePin, i); // from blue
+    analogWrite( RedPin, 255-i); // to red
+    delay(20);
+  }
 }
 
 ```
-
-
+With this working it's not hard to go to this:
 
 ```C
 #include "CYD_Panel.h"
@@ -185,8 +200,8 @@ void PanelCallback(CYD_channel event)
 
 
 
-
-Getting started with the CYD_Panel project I have learned a lot from the excellent tutorials on **RandomNerdTutorials.com** https://randomnerdtutorials.com<br>
+[RandomNerdTutorials](https://randomnerdtutorials.com)<br>
+Getting started with the CYD_Panel project I have learned a lot from the excellent tutorials on **RandomNerdTutorials.com**<br>
 They created an abundance of excellent electronics related project tutorials on a broad scope of topics including CYD.<br>
 They inspired me and helped me get started on CYD and ESP-NOW. Do check them out!<br>
 
