@@ -6,25 +6,61 @@ The main Panel knows 4 predefined layouts:
 <br>
 Display panel 320 x 116<br>
 Display_(1..8)<br>
-Display (text): 280 x 29 (x5) (1..4)<br>
-Display (text): 280 x 29 (x5) (5..8)<br>
+Display_(1..4) (text): 280 x 29 (x4)<br>
+Display_(5..8) (text): 140 x 29 (x4)<br>
   - small font 3 lines<br>
   - normal font 1 line<br>
   - large font 1 line<br>
 Button_(1..12)<br>
-slider_(1..6) (slider overlays 2 buttons)<br>
+Slider_(1..6) (slider overlays 2 buttons)<br>
 Led_(1..20)<br>
 Graph_(1...3)<br>
-
-<img height="160" alt="CYD-Panel_Layout_2 Buttons" src="https://github.com/user-attachments/assets/fab634f3-de44-42bf-94a0-f3db2c4b678f" />
-<img height="160" alt="CYD-Panel_Layout_2 Sliders" src="https://github.com/user-attachments/assets/cb8667c0-5326-484a-a737-2e4d68dac38c" />
 <br>
-
+## _LAYOUT_2<br>
+<img height="300" alt="CYD-Panel_Layout_2 Buttons" src="https://github.com/user-attachments/assets/fab634f3-de44-42bf-94a0-f3db2c4b678f" />
+<img height="300" alt="CYD-Panel_Layout_2 Sliders" src="https://github.com/user-attachments/assets/cb8667c0-5326-484a-a737-2e4d68dac38c" />
+<br>
+Display panel 320 x 170<br>
+Display_(1..10)<br>
+Display_(1..5) (text): 280 x 29 (x5)<br>
+Display_(6..10) (text): 140 x 29 (x5)<br>
+  - small font 3 lines<br>
+  - normal font 2 lines<br>
+  - large font 1 line<br>
+Button_(1..6)<br>
+Slider_(1..3) (slider overlays 2 buttons)<br>
+Led_(1..16)<br>
+Graph_(1..3)<br>
+<br>
+## _LAYOUT_3<br>
 <img height="160" alt="CYD-Panel Layout_3 Buttons" src="https://github.com/user-attachments/assets/d0a67ea9-9277-4a2c-bba9-e0aefc1a9432" />
 <img height="160" alt="CYD-Panel Layout_3 Sliders" src="https://github.com/user-attachments/assets/8560805c-2a06-46c3-aa20-b54f4f0f4ce5" />
 <br>
-
+Display panel 320 x 62<br>
+Display_(1..4)<br>
+Display_(1..2) (text): 280 x 31 (x2)<br>
+Display_(3..4) (text): 140 x 31 (x2)<br>
+  - small font 3 lines<br>
+  - normal font 1 line<br>
+  - large font 1 line<br>
+Button_(1..18)<br>
+Slider_(1..9) (slider overlays 2 buttons)<br>
+Led_(1..22)<br>
+Graph_(1..3)<br>
+<br>
+## _LAYOUT_4<br>
 <img height="160" alt="CYD-Panel Layout_4 Buttons" src="https://github.com/user-attachments/assets/2cdd1055-f415-4d56-97ae-c38c64be84a7" />
 <img height="160" alt="CYD-Panel Layout_4 Sliders" src="https://github.com/user-attachments/assets/37c591a0-dab5-451f-a2d4-2cd119522042" />
 <br>
-
+Display panel 320 x 170<br>
+Display_(1..10)<br>
+Display_(1..5) (text): 226 x 34 (x5)<br>
+Display_(5..10) (text): 113 x 34 (x5)<br>
+  - small font 3 lines<br>
+  - normal font 2 line<br>
+  - large font 1 line<br>
+Button_(1..9)<br>
+Slider_(1..3) (slider overlays 2 buttons)<br>
+Led_(1..19)<br>
+Graph_(1..3)<br>
+<br>
