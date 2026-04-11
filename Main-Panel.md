@@ -1,8 +1,8 @@
 The main Panel knows 4 predefined layouts:
 
 ## _LAYOUT_1 (default)<br>
-<img height="160" alt="CYD-Panel Layout_1 Buttons" src="https://github.com/user-attachments/assets/b4b79dc3-3fd6-44d3-9007-f6f2f21143c6" />
-<img height="160" alt="CYD-Panel Layout_1 Sliders" src="https://github.com/user-attachments/assets/9da3e41d-e7ce-46d4-bd29-1f4e9b484115" />
+<img height="300" alt="CYD-Panel Layout_1 Buttons" src="https://github.com/user-attachments/assets/b4b79dc3-3fd6-44d3-9007-f6f2f21143c6" />
+<img height="300" alt="CYD-Panel Layout_1 Sliders" src="https://github.com/user-attachments/assets/9da3e41d-e7ce-46d4-bd29-1f4e9b484115" />
 <br>
 Display panel 320 x 116<br>
 Display_(1..8)<br>
