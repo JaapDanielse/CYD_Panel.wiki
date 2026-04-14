@@ -2,7 +2,7 @@
 
 Depending on the layout, the main panel has 6 to 18 Buttons each with their own channel (Button_1 - Button_10).<br>
 When clicked a button generates a (void) Button_'x' channel event.<br>
-Buttons repeat after holding for 250 ms.<br>
+Buttons repeat after holding for 350 ms.<br>
 
 Sliders overlay with buttons. In the current Layouts, 2 buttons per slider.<br>
 
