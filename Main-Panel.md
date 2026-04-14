@@ -1,5 +1,5 @@
 The main panel is directly visible when the panel starts.<br> 
-Using `Panel.send` or `Panel.sendf` you can instrukt the panel to show a selection of displays, buttons, sliders and led's.<br>
+Using `Panel.send` or `Panel.sendf` you can instrukt the panel to show a selection of displays, buttons, sliders, led's and the ApplicationName.<br>
 As soon as a panel object is addressed it becomes visible. You can set it invisible by sending a `false` to its channel.<br> 
 Because the cheap yellow display is relatively small (2.8 inch) and has only has 320 x 240 pixel, I created a set of Layouts to choose from.<br>
 
