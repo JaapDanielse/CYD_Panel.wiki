@@ -1,1 +1,32 @@
 **Controls visibility and color of Led's on the main panel**<br>
+
+Depending on the layout the panel has between 16 and 22 led's each with it's own channel (Led_1..22)<br>
+A led can be set to a color (and visible) by sending a color to it.<br>
+A led can be set visible by sending a bool (`true` or `false`) to it.
+
+_Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel)_
+
+### Channel data:
+
+**Send**
+
+|Type|Description|
+|:---------|:-----------------------|
+|bool| Sets button visibility|
+|_Color, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
+
+
+**Receive** 
+
+|Type|Description|
+|:---------|:-----------------------|
+|void| When button is clicked. |
+
+### Example:
+```C
+...
+  Panel.send(Led_1, _Color,  _YELLOW); 
+...
+```
+### See also:
+
