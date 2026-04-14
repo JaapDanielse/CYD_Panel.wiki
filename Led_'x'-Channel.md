@@ -25,7 +25,8 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 ### Example:
 ```C
 ...
-  Panel.send(Led_1, _Color,  _YELLOW); 
+  Panel.send(Led_1, _Color,  _YELLOW); // set led 1 yellow
+  Panel.send(Led_2, false);  // set led 2 invisible
 ...
 ```
 ### See also:
