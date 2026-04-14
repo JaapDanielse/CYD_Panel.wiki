@@ -6,19 +6,15 @@ Channel names in brown. Numbered channels: first number in blue "to range" betwe
 ### Application Name
 On the panel the ApplicationName can be set to identify the Arduino application running.<br>
 Next to the text the text size and color can be set.<br>
-Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/VirtualPanel/wiki/ApplicationName-Channel)
+Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/ApplicationName-Channel)
 <br>
 
-### Panel Color
-The panel's color bars and the graph color bar can be set to distinguish between applications.<br>
-Reserved Channel: [PanelColor](https://github.com/JaapDanielse/VirtualPanel/wiki/PanelColor-Channel)
-<br>
-
-### Displays
-The panel has four displays (1-4) which can be used to output a string or numeric value<br>
-Displays 1 and 2 can be used over the full width of the display pane. In this case they overlap displays 3 and 4 which cover only half the pane. Next to the text the text size and color can be set.<br>
-When a display is double clicked a (void) event over the Display_'x' channel is generated. This is similar to a button clicked once. On receive you can, for instance, activate an input field over this display.
-Reserved Channel: [Display_'x'](https://github.com/JaapDanielse/VirtualPanel/wiki/Display_'x'-Channel)
+### (text) Displays
+Depending on the layout the panel has between 4 and 10 tekst displays<br>
+The displays on the right side can be used over the full width of the text space.<br>
+When the displays on the left side are visible these overlay the left side of the right displays.<br>
+When a display is double clicked a (void) event over the Display_'x' channel is generated. This is similar to a button clicked.<br>
+Reserved Channel: [Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Display_'x'-Channel)
 <br>
 
 ### Buttons
