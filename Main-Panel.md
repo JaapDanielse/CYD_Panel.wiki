@@ -1,19 +1,24 @@
+The main panel is directly visible when the panel starts.<br> 
+Using `Panel.send` or `Panel.sendf` you can instrukt the panel to show a selection of displays, buttons, sliders and led's.<br>
+As soon as a panel object is addressed it becomes visible. You can set it invisible by sending a `false` to its channel.<br> 
+Because the cheap yellow display is relatively small (2.8 inch) and has only has 320 x 240 pixel, I created a set of Layouts to choose from.<br>
+
 The main Panel knows 4 predefined layouts:
 
 ## _LAYOUT_1 (default)<br>
 <img height="300" alt="CYD-Panel Layout_1 Buttons" src="https://github.com/user-attachments/assets/b4b79dc3-3fd6-44d3-9007-f6f2f21143c6" />
 <img height="300" alt="CYD-Panel Layout_1 Sliders" src="https://github.com/user-attachments/assets/9da3e41d-e7ce-46d4-bd29-1f4e9b484115" />
 <br>
-Display panel 320 x 116<br>
-Display_(1..4) (text): 280 x 29 (x4)<br>
-Display_(5..8) (text): 140 x 29 (x4)<br>
+Display panel 320 x 116 - 8 text displays<br>
+<b>Display_(1..4)</b> (text): 280 x 29 (x4)<br>
+<b>Display_(5..8)</b> (text): 140 x 29 (x4)<br>
   - small font 3 lines<br>
   - normal font 1 line<br>
   - large font 1 line<br>
-Button_(1..12)<br>
-Slider_(1..6) (slider overlays 2 buttons)<br>
-Led_(1..20)<br>
-Graph_(1...3)<br>
+<b>Button_(1..12)</b><br>
+<b>Slider_(1..6)</b> (slider overlays 2 buttons)<br>
+<b>Led_(1..20)</b><br>
+<b>Graph_(1...3)</b><br>
 <br>
 <h2>_LAYOUT_2</h2>
 <img height="300" alt="CYD-Panel_Layout_2 Buttons" src="https://github.com/user-attachments/assets/fab634f3-de44-42bf-94a0-f3db2c4b678f" />
@@ -49,15 +54,15 @@ Display panel 320 x 62 - 4 text displays:<br>
 <img height="300" alt="CYD-Panel Layout_4 Buttons" src="https://github.com/user-attachments/assets/2cdd1055-f415-4d56-97ae-c38c64be84a7" />
 <img height="300" alt="CYD-Panel Layout_4 Sliders" src="https://github.com/user-attachments/assets/37c591a0-dab5-451f-a2d4-2cd119522042" />
 <br>
-Display panel 320 x 170<br>
-Display_(1..10)<br>
-Display_(1..5) (text): 226 x 34 (x5)<br>
-Display_(5..10) (text): 113 x 34 (x5)<br>
+Display panel 320 x 170 - 10 text displays<br>
+<b>Display_(1..10)</b><br>
+<b>Display_(1..5)</b> (text): 226 x 34 (x5)<br>
+<b>Display_(5..10)</b> (text): 113 x 34 (x5)<br>
   - small font 3 lines<br>
-  - normal font 2 line<br>
+  - normal font 2 lines<br>
   - large font 1 line<br>
-Button_(1..9)<br>
-Slider_(1..3) (each slider overlays 2 buttons)<br>
-Led_(1..19)<br>
-Graph_(1..3)<br>
+<b>Button_(1..9)</b><br>
+<b>Slider_(1..3)</b> (each slider overlays 2 buttons)<br>
+<b>Led_(1..19)</b><br>
+<b>Graph_(1..3)</b><br>
 <br>
