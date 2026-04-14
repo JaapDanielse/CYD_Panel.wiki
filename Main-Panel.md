@@ -1,13 +1,20 @@
 The main panel is directly visible when the panel starts.<br> 
+
+<img width="835" height="612" alt="CYD_Panel MainPanel Overview" src="https://github.com/user-attachments/assets/1cc5b645-c2d3-4471-8aa2-9dbe86589c4d" /><br>
+_Main panel in Layout_2. Channel names in brown_<br>
+
+The main panel contains a number of controls and displays depending on the Layout used.<br>
+The main panel and (and the other panels too) also allow to change panel between the main-, monitor- and info-panel. (top left small buttons)<br>
+
 Using `Panel.send` or `Panel.sendf` you can instrukt the panel to show a selection of displays, buttons, sliders, led's and the ApplicationName.<br>
 As soon as a panel object is addressed it becomes visible. You can set it invisible by sending a `false` to its channel.<br> 
 Because the cheap yellow display is relatively small (2.8 inch) and has only has 320 x 240 pixel, I created a set of Layouts to choose from.<br>
 
-The main Panel knows 4 predefined layouts:
+The main Panel knows 4 predefined layouts:<br>
 
 ## _LAYOUT_1 (default)<br>
-<img height="300" alt="CYD-Panel Layout_1 Buttons" src="https://github.com/user-attachments/assets/b4b79dc3-3fd6-44d3-9007-f6f2f21143c6" />
-<img height="300" alt="CYD-Panel Layout_1 Sliders" src="https://github.com/user-attachments/assets/9da3e41d-e7ce-46d4-bd29-1f4e9b484115" />
+<img height="300" alt="CYD-Panel Layout_1 Slider
+s" src="https://github.com/user-attachments/assets/9da3e41d-e7ce-46d4-bd29-1f4e9b484115" />
 <br>
 Display panel 320 x 116 - 8 text displays<br>
 <b>Display_(1..4)</b> (text): 280 x 29 (x4)<br>
