@@ -2,7 +2,7 @@
 The monitor panel holds 6 MonitorFields: MonitorField_(1..6).
 When clicked the visible displays generate a void event on their channel which can be used to take desired actions.<br>
 
-_Reserved to the [Monitor Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/Monitor-Panel)_<br>
+_Reserved to the [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel)_<br>
 
 **Send**
 |Type|Description|
