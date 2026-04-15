@@ -4,3 +4,4 @@ The monitor panel can be accessed using the middle of the tree buttons in the up
 <img height="300" alt="CYD_Panel Monitor Panel" src="https://github.com/user-attachments/assets/d45adad8-21d4-485f-80e5-0b689409b6f2" /><br>
 
 ## See also:
+[Monitor Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel-Controls)<br>
