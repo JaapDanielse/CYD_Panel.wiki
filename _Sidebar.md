@@ -16,7 +16,6 @@
 * [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel)
 * [Monitor Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel-Controls)
 * Monitor Panel Channels
-  * [Monitor](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Channel)
   * [MonitorField](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
 * [Info-Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Info-Panel)
 * [Info-Panel-Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Info-Panel-Controls)
