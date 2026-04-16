@@ -10,17 +10,17 @@ Hence the letters to preserve the logical order.<br>
 
 ## Rolling Graph (D)
 
-## Static Graph (D)
+## Static Graph (E)
 
-## Calculator (G)
+## Calculator (F)
 More of a showcase than an example this sketch makes the panel into a fully functional calculator.<br>
 Because the ESP32 provides `(u)int64_t` and `double` (double precision float) it is possible to create a quite powerful calculator without the need to 
 use comlex calculation.<br>
 And it was fun to build!<br>
 
-## RGB Led Control (H)
+## RGB Led Control (G)
 
-## Panel_Demo (AA)
+## Panel_Demo (Q)
 The Panel Demo was created to have test sketch that uses all available functionality.<br>
 The Panel Demo sketch uses all layouts by switching from one to the next controlled by a button.<br>
 In the code 
