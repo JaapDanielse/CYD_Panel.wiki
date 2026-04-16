@@ -34,9 +34,9 @@ This will prompt you if you want to replace the existing User_Setup.h. Select re
 
 ## 3 Compile a CYD_panel example
 * In the Arduino IDE select File > Examples and scroll down to CYD_Panel in the "Examples from custom libraries" section.
-* Select CYD_Panel > A_CYD_Panel_Demo. This will load the example sketch.
+* Select CYD_Panel > Q_CYD_Panel_Demo. This will load the example sketch.
 * Under tools select Board > ESP32 > ESP32 Dev Module.
-* Connect the Cheap Yellow Display to your PC.
+* Connect the Cheap-Yellow-Display to your PC.
 * Under tools select the com port.
 * Upload the sketch (->)
 
