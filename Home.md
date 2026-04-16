@@ -40,7 +40,7 @@ Of course you can use the CYD_Panel stand-alone on the CYD itself. This gives a 
 But, since the board is built around the ESP-WROOM-32 which supports WiFi, it was very appealing to use this to enable remote control.
 For this the ESP-NOW protocols seemed a very good fit. 
 So using a secondary library, CYD_Panel_ESPNow, CYD_Panel can be setup as remote display and control of a remote ESP32 or ESP8266.<br>
-Apart from including the CYD_Panel_ESPNow library de same simple interaction that CYD_panel uses can be used.<br>
+Apart from including the CYD_Panel_ESPNow library the same simple interaction that CYD_panel uses can be used remotely.<br>
 There is no need to configure IP- or MAC addresses. The remote device will automatically connect and pair with the CYD_Panel.<br>
 This allows you to turn your CYD_Panel into a remote control and display for your application.<br>
 
