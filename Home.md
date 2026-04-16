@@ -18,7 +18,7 @@ _Several CYD-like boards are sold. To avoid problems, is the board, CYD_Panel ha
 
 ### CYD_Panel
 CYD_Panel is a UI toolbox for Experiment Controle running on the Cheap Yellow Display.
-Based on VirtualPanel, which runs on Windows, CYD_Panel provides easy implementable display and control functionality running on a cheap and readily available development board with an abundance of functionality.
+Based on VirtualPanel, which runs on Windows, CYD_Panel provides easy implementable display and control functionality running on a cheap and readily available development board with an abundance of functionality on board.
 
 CYD_Panel provides 4 predefined screen layouts each of which can be configured selecting the available UI components: buttons, sliders, led's, displays and graphs. Next to this there is a monitor screen with 6 extra displays for monitoring and debug purposes. 
 
@@ -36,7 +36,10 @@ CYD_Panel provides 4 predefined screen layouts each of which can be configured s
 This of course limits possibilities but it enables setting up quick control over your experiment without the need for breadboard wiring.<br> 
 
 ### Remote
-Using a secondary library, CYD_Panel_ESPNow, CYD_Panel can be setup as remote display and control of a remote ESP32 or ESP8266.<br>
+Of course you can use the CYD_Panel stand-alone on the CYD itself. This gives a lot of functionality in one board.<br>
+But, since the board is built around the ESP-WROOM-32 which supports WiFi, it was very appealing to use this to enable remote control.<br>
+For this the ESP-NOW protocols seemed a very good fit.<br>
+So using a secondary library, CYD_Panel_ESPNow, CYD_Panel can be setup as remote display and control of a remote ESP32 or ESP8266.<br>
 Apart from including the CYD_Panel_ESPNow library de same simple interaction that CYD_panel uses can be used.<br>
 There is no need to configure IP- or MAC addresses. The remote device will automatically connect and pair with the CYD_Panel.<br>
 This allows you to turn your CYD_Panel into a remote control and display for your application.<br>
