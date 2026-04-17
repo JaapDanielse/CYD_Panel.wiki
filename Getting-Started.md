@@ -1,4 +1,7 @@
 # Getting Started
+Before installing the
+https://randomnerdtutorials.com/installing-esp32-arduino-ide-2-0/
+
 ## 1. Installing Arduino Libraries
 ### Installing the TFT_eSPI library
 * Open your Arduino IDE and go to Sketch > Include Library > Manage Libraries.
