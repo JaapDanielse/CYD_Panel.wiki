@@ -1,7 +1,8 @@
 To handle events from the panel in your own code you need to implement a local PanelCallback() function.
-The name and structure void PanelCallback(vp_channel event) is defined in VirtualPanel.h. <br>
-The function will be called if an event is decoded by the the Panel.receive() function.<br>
+The name and structure void PanelCallback(vp_channel event) is defined in CYD_Panel.h. <br>
+The function will be called if an event is detected by the the Panel.receive() function.<br>
 PanelCallback has one attribute, the event (channelid)<br>
+If an event is accompanied by a value this is available in the [Panel Variables](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Variables).<br>
 
 ### Declaration
 
