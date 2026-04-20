@@ -2,9 +2,10 @@
 * [Getting started](https://github.com/JaapDanielse/CYD_Panel/wiki/Getting-Started)
 * [Developing](https://github.com/JaapDanielse/CYD_Panel/wiki/Developing)
 * [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)
-* [Panel Variables](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Variables)
-* [PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Connected)
-* [Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset)
+  * PanelControls
+  * [Panel Variables](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Variables)
+  * [PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Connected) 
+  * [Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset)
 * [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel)
 * [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
 * Main Panel Channels
