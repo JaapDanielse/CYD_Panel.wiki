@@ -2,7 +2,7 @@
 * [Getting started](https://github.com/JaapDanielse/CYD_Panel/wiki/Getting-Started)
 * [Developing](https://github.com/JaapDanielse/CYD_Panel/wiki/Developing)
 * [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)
-  * PanelControls
+* PanelControls
   * [Panel Variables](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Variables)
   * [PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Connected) 
   * [Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset)
