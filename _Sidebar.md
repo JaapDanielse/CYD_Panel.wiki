@@ -37,4 +37,4 @@
 * Miscellaneous
   * [Tips Tricks and Remarks](https://github.com/JaapDanielse/CYD_Panel/wiki/Tips-Tricks-and-Remarks)
   * [Release Notes](https://github.com/JaapDanielse/CYD_Panel/wiki/ReleaseNotes)
-  * [About](https://github.com/JaapDanielse/CYD_Panel/wiki/About-VirtualPanel)
+  * [About](https://github.com/JaapDanielse/CYD_Panel/wiki/About-CYD_Panel)
