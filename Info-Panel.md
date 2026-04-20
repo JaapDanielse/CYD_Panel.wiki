@@ -9,4 +9,11 @@ The InfoPanel has a title line which can be addressed through the _InfoTitle Par
 
 
 ### InfoPanel (Info text)
-The InfoPanel has up to 9 text lines. [InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br> 
+The InfoPanel has up to 9 text lines.<br>
+[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br> 
+
+## See also:
+* [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel)
+* [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
+* [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel)
+* [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
