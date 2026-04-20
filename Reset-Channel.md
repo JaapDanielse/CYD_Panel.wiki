@@ -1,5 +1,5 @@
 **Controls panel reset and layout choice**<br>
-**The Reset channel resets the panel to the start condition**<br>
+The Reset channel resets the panel to the start condition<br>
 This can be used if more than one panel layout is used when switching layouts<br>
 
 _Reserved to the Application Controls
