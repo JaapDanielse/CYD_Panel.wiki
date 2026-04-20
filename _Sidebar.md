@@ -25,7 +25,7 @@
   * [InfoText](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoText-Channel)
 * Resource Names
   * [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)
-  * [Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Text-Size)
+  * [Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)
 * Functions
   * [Panel.begin()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.begin()-Function)
   * [Panel.receive()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.receive()-Function)
