@@ -13,8 +13,9 @@ Because the cheap yellow display is relatively small (2.8 inch) and has only has
 The main Panel knows 4 predefined layouts:<br>
 
 ## _LAYOUT_1 (default)<br>
-<img height="300" alt="CYD-Panel Layout_1 Slider
-s" src="https://github.com/user-attachments/assets/9da3e41d-e7ce-46d4-bd29-1f4e9b484115" />
+
+<img height="300" alt="CYD-Panel Layout_1 Buttons" src="https://github.com/user-attachments/assets/8b1f057b-775c-4373-aa73-aca52959712c" />
+<img height="300" alt="CYD-Panel Layout_1 Sliders" src="https://github.com/user-attachments/assets/9da3e41d-e7ce-46d4-bd29-1f4e9b484115" />
 <br>
 Display panel 320 x 116 - 8 text displays<br>
 <b>Display_(1..4)</b> (text): 280 x 29 (x4)<br>
