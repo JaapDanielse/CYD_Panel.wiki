@@ -74,3 +74,6 @@ Display panel 320 x 170 - 10 text displays<br>
 <b>Led_(1..19)</b><br>
 <b>Graph_(1..3)</b><br>
 <br>
+
+<h2>See also:</h2>
+<li> <a href="https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls">Main Panel Controls</a>
