@@ -3,8 +3,7 @@ The Panel.send() has a number of overlayed declarations allowing different param
 
 ### Declaration
 `Panel.send(CYD_channel);`<br>
-`Panel.send(CYD_channel, uint8_t);`<br>
-`Panel.send(CYD_channel, uint16_t);`<br>
+`Panel.send(CYD_channel, int16_t);`<br>
 `Panel.send(CYD_channel, const char*);`<br>
 `Panel.send(CYD_channel, CYD_param);`<br>
 `Panel.send(CYD_channel, CYD_param, int16_t);`<br>
