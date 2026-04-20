@@ -46,10 +46,10 @@ Each graph can be set in a rolling and a static mode. [Graph_'x'](https://github
 <br>
 
 ## See also:
-* [Basic Examples Button](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#button-a
-* [Basic Examples Slider](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#slider-b
-* [Basic Examples Rolling Graph](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#rolling-graph-d
-* [Basic Examples Static Graph](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#static-graph-e
+* [Basic Examples Button](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#button-a)
+* [Basic Examples Slider](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#slider-b)
+* [Basic Examples Rolling Graph](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#rolling-graph-d)
+* [Basic Examples Static Graph](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#static-graph-e)
 
 
 
