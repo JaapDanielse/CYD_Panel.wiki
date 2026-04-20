@@ -6,9 +6,9 @@ Color names can be used to set _Color and _BackColor on Display, Button, Led and
 | _GRAY|$\color{#999}{\textsf{█}}$|
 | _PURPLE|$\color{#909}{\textsf{█}}$|
 | _PINK|$\color{#f0f}{\textsf{█}}$|
-| _LBLUE***|$\color{#8cf}{\textsf{█}}$|
+| _LBLUE|$\color{#8cf}{\textsf{█}}$|
 | _BLUE|$\color{#55f}{\textsf{█}}$|
-| _DBLUE***|$\color{#009}{\textsf{█}}$|
+| _DBLUE|$\color{#009}{\textsf{█}}$|
 | _GREEN|$\color{#0c0}{\textsf{█}}$|
 | _YELLOW|$\color{#fc0}{\textsf{█}}$|
 | _ORANGE|$\color{#fa0}{\textsf{█}}$|
