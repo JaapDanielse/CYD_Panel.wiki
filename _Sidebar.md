@@ -13,12 +13,10 @@
   * [Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel)
   * [Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
 * [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel)
-* [Monitor Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel-Controls)
 * Monitor Panel Channels
-  * [MonitorField](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
+  * [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
 * [Info-Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Info-Panel)
-* [Info-Panel-Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Info-Panel-Controls)
-* Info Panel Channel 
+* Info Panel Channel / Control 
   * [InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)
   * [InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)
 * Resource Names
