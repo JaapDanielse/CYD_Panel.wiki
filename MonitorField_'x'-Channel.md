@@ -8,9 +8,9 @@ _Reserved to the [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/
 |Type|Description|
 |:---------|:-----------------------|
 |string| Sets visible and changes display text. |
-|[_Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
-|[_BackColor](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes background color. |
-|[_Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes text size. |
+|_Color[color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
+|_BackColor[color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes background color. |
+|_Font[font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes text size. |
 
 **Receive** 
 
