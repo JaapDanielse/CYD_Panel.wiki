@@ -1,6 +1,6 @@
 # Getting Started
-Before installing the
-https://randomnerdtutorials.com/installing-esp32-arduino-ide-2-0/
+Before following these instructions make sure your IDE has been setup to work with ESP32.<br>
+If you have not, check out this tutorial from Random Nerds : https://randomnerdtutorials.com/installing-esp32-arduino-ide-2-0/
 
 ## 1. Installing Arduino Libraries
 ### Installing the TFT_eSPI library
