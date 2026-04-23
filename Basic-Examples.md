@@ -12,27 +12,27 @@ Very simple example just to demonstrate how the basics work. The main components
 
 In this application the panel has only one button which controls the "process" a random number being displayed on one of the panels displays.<br>
 
-[Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
-[Panel.begin()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.begin()-Function)
-[Panel.receive()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.receive()-Function)
-[PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function)
-[Panel.send()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.send()-Function)
-[ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/ApplicationName-Channel)
-[Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Display_'x'-Channel)
-[Button_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Button_'x'-Channel)
-[Led_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Led_'x'-Channel)
+[Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls), 
+[Panel.begin()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.begin()-Function), 
+[Panel.receive()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.receive()-Function), 
+[PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function), 
+[Panel.send()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.send()-Function), 
+[ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/ApplicationName-Channel), 
+[Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Display_'x'-Channel), 
+[Button_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Button_'x'-Channel), 
+[Led_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Led_'x'-Channel), 
 
 
 ### Slider (B)
 The slider example extends the button example by adding a slider which controls a multiplication factor.<br>
 * New components:<br>
-* Setting a slider text: `Panel.send(Slider_2, "factor");`, 
-* Setting a slider MaxValue: `Panel.send(Slider_2, _MaxValue, (int16_t) 100);`,  
-* Setting a slider initial value: `Panel.send(Slider_2, Factor);`, 
-* Getting a value from a slider: `case Slider_1: Factor = Panel.cydr_int`, 
+* Setting a slider text: `Panel.send(Slider_2, "factor");` 
+* Setting a slider MaxValue: `Panel.send(Slider_2, _MaxValue, (int16_t) 100);`  
+* Setting a slider initial value: `Panel.send(Slider_2, Factor);` 
+* Getting a value from a slider: `case Slider_1: Factor = Panel.cydr_int` 
 
-[Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel)
-[Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function)
+[Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel), 
+[Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function), 
 
 ### Monitor-Info (C)
 
