@@ -3,6 +3,15 @@ These examples have been set up as a small tutorial to guide you trough the basi
 Hence the letters to preserve the logical order.<br> 
 
 ### Button (A)
+Very simple example just to demonstrate how the basics work. The main components:
+* Including the CYD_Panel library `#include "CYD_Panel.h`
+* Initializing the panel connection `Panel.begin();`
+* Receiving data from the panel: `Panel.receive();` and `PanelCallback();`
+* Setting up your panel configurartion: `PanelConnected` (event)
+* Sending data to the panel `Panel.send();` Using the channels: ApplicationName, Button_1, Display_1, and Led_1.
+
+In this application the panel has only one button which controls the "process" a random number being displayed on one of the panels displays.<br>
+
 [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
 [Panel.begin()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.begin()-Function)
 [Panel.receive()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.receive()-Function)
@@ -15,6 +24,12 @@ Hence the letters to preserve the logical order.<br>
 
 
 ### Slider (B)
+The slider example extends the button example by adding a slider which controls a multiplication factor.<br>
+* New components:<br>
+* Setting a slider text: `Panel.send(Slider_2, "factor");`, 
+* Setting a slider MaxValue: `Panel.send(Slider_2, _MaxValue, (int16_t) 100);`,  
+* Setting a slider initial value: `Panel.send(Slider_2, Factor);`, 
+* Getting a value from a slider: `case Slider_1: Factor = Panel.cydr_int`, 
 
 [Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel)
 [Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function)
@@ -24,7 +39,6 @@ Hence the letters to preserve the logical order.<br>
 [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
 [InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)
 [InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)
-
 
 ### Rolling Graph (D)
 [Graph_'x', _Rolling](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
