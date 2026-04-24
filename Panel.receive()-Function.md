@@ -18,3 +18,5 @@ void loop() {
 ```
 
 ### See also
+* [PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function)
+* [Basic Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples)
