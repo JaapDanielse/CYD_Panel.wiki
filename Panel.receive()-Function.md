@@ -1,4 +1,4 @@
-Panel receive checks for incoming events (button click, slider move etc.) from the panel.<br>
+**Panel receive checks for incoming events (button click, slider move etc.) from the panel.**<br>
 When an event occurs the PanelCalback() function which you need to create within your application
 is called. For details on this see: [PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function).<br>
 The Panel.receive() function will typically be in the Arduino loop() function.<br>
