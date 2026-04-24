@@ -1,4 +1,4 @@
-The Panel.send() function alows you to send data to the Panel.<br>
+**The Panel.send() function alows you to send data to the Panel.**<br>
 The Panel.send() has a number of overlayed declarations allowing different parameter sets.<br>
 
 ### Declaration
