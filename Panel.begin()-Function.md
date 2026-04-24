@@ -5,16 +5,16 @@ The Panel.begin function must be executed in the Arduino setup() function.<br>
 
 ### Declaration
 `void Panel.begin();`<br>
-`void Panel.begin();` (overload).<br>
+`void Panel.begin(CYD_layout);` (overload).<br>
 
 ### Example
 Default<br>
 ```C
 void setup() {
-  Panel.begin(CYD_layout); // Initialize the panel communications
+  Panel.begin(); // Initialize the panel communications. Default _LAYOUT_1
 }
 ```
-Alternative with laypout selection<br>
+Alternative with layout selection<br>
 ```C
 void setup() {
   Panel.begin(_LAYOUT_2); // Initialize the panel communications
