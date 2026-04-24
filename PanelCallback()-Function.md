@@ -35,4 +35,6 @@ void PanelCallback(vp_channel event) { // Panel callback routine
 ```
 
 ### See also
+* [Panel.receive()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.receive()-Function)
+* [Basic Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples)
 
