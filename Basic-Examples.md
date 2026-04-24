@@ -35,6 +35,10 @@ The slider example extends the button example by adding a slider which controls 
 [Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function), 
 
 ### Monitor-Info (C)
+The Monitor-Info example is again an extension of the previous example.<br>
+This time addition is 
+
+
 
 [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
 [InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)
