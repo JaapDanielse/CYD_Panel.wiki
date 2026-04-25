@@ -20,7 +20,7 @@
   * [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
 * [Info-Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Info-Panel)
 * Info Panel Channel / Control 
-  * [InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoPanel-Channel)
+  * [InfoPanel (channel)](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoPanel-Channel)
 * Resource Names
   * [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)
   * [Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)
