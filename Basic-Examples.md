@@ -62,7 +62,7 @@ The Panel the static graph is similar to the rolling graph but it displays value
 
 New components:<br>
 * Set the mode to "static" `Panel.send(Graph_1, _Static);'<br>
-* Set the number of data values for the graph `Panel.send(Graph_1, _ValueCount, (int16_t) 100);'<br>
+* Set the number of data values for the graph `Panel.send(Graph_1, _ValueCount, (int16_t) 80);' (80 is max value)<br>
 
 [Graph_'x', _Static](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
 [Graph_'x', _ValueCount](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
