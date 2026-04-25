@@ -67,6 +67,10 @@ New components:<br>
 [Graph_'x', _Static](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
 [Graph_'x', _ValueCount](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
 
+<hr>
+
+## Showcases
+
 ### Calculator (F)
 More of a showcase than an example this sketch makes the panel into a fully functional calculator.<br>
 Because the ESP32 provides `(u)int64_t` and `double` (double precision float) it is possible to create a quite powerful calculator without the need to 
@@ -74,12 +78,16 @@ use complex calculation methods.<br>
 The function of the - (minus) as both operation and as sign was a bit of a challenge.<br>
 But it was fun to make!<br>
 
-## RGB Led Control (G)
+### RGB Led Control (G)
 On the back of the CYD sits an RGB led (don't ask me why it stits there).<br>
 So, as a demo, I made a control example for it.<br>
 You find a simplified version of this on the [Developing](https://github.com/JaapDanielse/CYD_Panel/wiki/Developing) page.<br>
 
-## Panel_Demo (Q)
+<hr>
+
+## Demo and Test
+
+### Panel_Demo (Q)
 Q_Panel_Demo for questions you may still have.<br>
 This Panel Demo was created to have test sketch that uses all available functionality.<br>
 The Panel Demo sketch uses all layouts by switching from one to the next controlled by a button.<br>
