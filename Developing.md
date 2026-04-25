@@ -10,7 +10,6 @@ Now you need to initialize the library port object by adding `Panel.begin();` in
 To tell the panel what to do a set of channels to each of the controls is provided.<br>
 You will find a page for each channel and a specification of the data you can send over the channel.<br>
 Each Panel has its own set of (reserved) channels. In the pages describing each panel you will find a list.<br> 
-The channels are also listed in the wiki sidebar.<br>
 [PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Connected), 
 [Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset-Channel),
 [ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/ApplicationName-Channel),
@@ -20,8 +19,8 @@ The channels are also listed in the wiki sidebar.<br>
 [Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel),
 [Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel),
 [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel),
-[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)
-
+[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br>
+The channels are also listed in the wiki sidebar.<br>
 
 ### Sending data to the panel
 The function call for sending data tot the panel is Panel.send(). This function has overloads for different types of send. Listed for each channel.
