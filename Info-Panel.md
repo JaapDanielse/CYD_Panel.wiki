@@ -5,11 +5,11 @@ InfoPanel allows the developer to create an "about message" and/or instructions 
 ## Info Panel Controls
 ### InfoPanel, _InfoTitle
 The InfoPanel has a title line which can be addressed through the _InfoTitle Parameter.<br>
-[InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br>
+[InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoPanel-Channel)<br>
 
 ### InfoPanel (Info text)
 The InfoPanel has up to 9 text lines.<br>
-[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br> 
+[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoPanel-Channel)<br> 
 
 ### Only Panel.send()!
 Since the info Panel is intended to display static information which must be sent to the panel.<br>
