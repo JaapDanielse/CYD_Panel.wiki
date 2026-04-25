@@ -25,7 +25,7 @@ In this application the panel has only one button which controls the "process" a
 
 ### Slider (B)
 The slider example extends the button example by adding a slider which controls a multiplication factor.<br>
-* New components:<br>
+New components:<br>
 * Setting a slider text: `Panel.send(Slider_2, "factor");` 
 * Setting a slider MaxValue: `Panel.send(Slider_2, _MaxValue, (int16_t) 100);`  
 * Setting a slider initial value: `Panel.send(Slider_2, Factor);` 
@@ -36,15 +36,19 @@ The slider example extends the button example by adding a slider which controls 
 
 ### Monitor-Info (C)
 The Monitor-Info example is again an extension of the previous example.<br>
-This time addition is 
+This time addition is the use of the monitor fields and the InfoPanel.<br>
+New components:<br>
+ * Write to the Monitor fields 'Panel.send(MonitorField_1, "test");`
+ * Write to the InfoPanel Title 'Panel.send(InfoPanel, _Title, "test");`
+ * Write to the InfoPanel Title 'Panel.send(InfoPanel, "test");`
 
-
-
-[MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
-[InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)
-[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)
+[MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel),
+[InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel),
+[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br>
 
 ### Rolling Graph (D)
+The Panel supports two modes of 
+
 [Graph_'x', _Rolling](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
 [Graph_'x', _ValueCount](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
 
