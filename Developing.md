@@ -221,6 +221,7 @@ For this I created a set of forms covering each of the layouts. You will find th
 
 ## See also:
 * [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)<br>
+* [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)<br>
 * [Basic Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples)<br>
 * [RandomNerdTutorials](https://randomnerdtutorials.com)<br>
 Getting started with the CYD_Panel project I have learned a lot from the excellent tutorials on **RandomNerdTutorials.com**<br>
