@@ -19,5 +19,6 @@ This, in effect, only stores the pointer to the const char string in your code.<
 ## See also:
 * [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel)
 * [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
+* [InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoPanel-Channel)
 * [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel)
 * [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
