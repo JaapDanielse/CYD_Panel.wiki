@@ -47,12 +47,23 @@ New components:<br>
 [InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br>
 
 ### Rolling Graph (D)
-The Panel supports two modes of 
+The Panel supports two modes of of graphic representation: the static graph (next example) and the static graph.<br>
+The rolling graph (default) displays values as they are sent to the graph object.<br>
 
-[Graph_'x', _Rolling](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
-[Graph_'x', _ValueCount](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
+New components:<br>
+* Set the color of the graph line `Panel.send(Graph_1, _Color, _YELLOW);'
+* Set the color of the graph line `Panel.send(Graph_1, _Color, _YELLOW);'
+* Write a value to the graph `Panel.send(Graph_1, (byte) 127);` (must be a byte)
+
+[Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)<br>
 
 ### Static Graph (E)
+The Panel the static graph is similar to the rolling graph but it displays values only after all have been sent to the graph object.<br>
+
+New components:<br>
+* Set the mode to "static" `Panel.send(Graph_1, _Static);'<br>
+* Set the number of data values for the graph `Panel.send(Graph_1, _ValueCount, (int16_t) 100);'<br>
+
 [Graph_'x', _Static](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
 [Graph_'x', _ValueCount](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
 
