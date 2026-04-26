@@ -34,13 +34,13 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ```C
 Panel.send(Slider_1, "Value"); // set slider text
 Panel.send(Slider_1, _BackColor, _YELLOW); // set slider's slider pad color
-Panel.send(Slider_1, MaxValue, (int16_t) 120); // set slider max value
-Panel.send(Slider_1, (int16_t) 60); // set slider initial value
+Panel.send(Slider_1, MaxValue, 120); // set slider max value
+Panel.send(Slider_1, 60); // set slider initial value
 
 PanelCallback(vp_channel event) {  
   switch (event) { 
     case Slider_1:
-      Panel.sendf(Display_1, "Slider 1 value: %d", Panel.vpr_int);
+      Panel.sendf(Display_1, "Slider 1 value: %d", Panel.cydr_int);
       break;
     ...
   }
