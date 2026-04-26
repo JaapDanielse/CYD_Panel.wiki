@@ -14,17 +14,19 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |bool| Sets slider visibility. |
 |string| Sets visible and changes slider label text. |
-|_MaxValue, int16_t| Sets slider maximum value. |
-|int16_t| sets slider initial value. |
+|_MaxValue, int*| Sets slider maximum value. |
+|int*| sets slider initial value. |
 |_Color, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Sets slider text color |
 |_BackColor, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Sets slider's slider pad color. |
 |_Font, [font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes slider's text size. (_SMALL, _NORMAL, _BIG) |
+
+*can be int, in16_t or int32_t
 
 **Receive** 
 
 |Type|Description|
 |:---------|:-----------------------|
-|int16_t| When slider is moved. |
+|int| When slider is moved. |
 
 
 ### Example:
