@@ -4,8 +4,8 @@
 * [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)
 * Panel Controls
   * [Panel Variables](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Variables)
-  * [PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Connected) 
-  * [Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset-Channel)
+  * [PanelConnected (channel)](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Connected) 
+  * [Reset (channel)](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset-Channel)
 * [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel)
 * [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
 * Main Panel Channels
@@ -19,7 +19,7 @@
 * Monitor Panel Channels
   * [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
 * [Info-Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Info-Panel)
-* Info Panel Channel / Control 
+* Info Panel Channels / Param
   * [InfoPanel (channel)](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoPanel-Channel)
 * Resource Names
   * [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)
