@@ -14,13 +14,16 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 
 |Type|Description|
 |:---------|:-----------------------|
-|uint8_t| value / sets visible|
+|byte*| value / sets visible|
 |_Rolling (def.)| select Rolling mode|
 |_Static| seletc Static mode|
-|_MaxValue, int16_t| set number of values |
+|_ValueCount, int**| set number of values |
 |_Color, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Set graph color|
 |_Clear| Clear graph values |
 |bool| graph visibility|
+
+*byte or uint8_t<br>
+**can be int, int16_t or int32_t<br>
 
 ### Example:
 
@@ -38,7 +41,7 @@ PanelCallback(vp_channel event)
   { 
     case PanelConnected:
       ...
-      Panel.send(Graph_1, _MaxValue, (int16_t) 60); 
+      Panel.send(Graph_1, _MaxValue, 60); 
       Panel.send(Graph_1, _Color, _RED); 
       ...
       break;
