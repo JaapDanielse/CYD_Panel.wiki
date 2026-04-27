@@ -1,6 +1,7 @@
 When receiving data from the panel application this is made available in one of the Panel variables.
 The Variables are publicly available from the panel. They must be copied to a local variable
-while handling the event. The value is not available after. example:<br>
+while handling the event. The value is not available after a next event.<br>
+example:<br>
 ` myValue = Panel.cydr_int;`<br>
 
 The variable type is made available in the Panel.vpr_type variable (of vp_type::).
