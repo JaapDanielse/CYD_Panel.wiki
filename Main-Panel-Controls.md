@@ -10,9 +10,9 @@ Reserved Channel: [ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wi
 <br>
 
 ### Displays (text)
-Depending on the layout the panel has between 4 and 10 tekst displays<br>
+Depending on the layout the panel has between 4 and 10 text displays<br>
 The displays on the right side can be used over the full width of the text space.<br>
-When the displays on the left side are visible these overlay the left side of the right displays.<br>
+When the displays on the left side are made visible these overlap the left side of the right displays, resulting in two smaller displays.<br>
 When a display is double clicked a (void) event over the Display_'x' channel is generated. This is similar to a button clicked.<br>
 Reserved Channel: [Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Display_'x'-Channel)
 <br>
