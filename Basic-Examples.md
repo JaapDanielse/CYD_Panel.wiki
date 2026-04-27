@@ -79,7 +79,7 @@ The function of the - (minus) as both operation and as sign was a bit of a chall
 But it was fun to make!<br>
 
 ### RGB Led Control (G)
-On the back of the CYD sits an RGB led (don't ask me why it stits there).<br>
+On the back of the CYD sits an RGB led (don't ask me why it sits there).<br>
 So, as a demo, I made a control example for it.<br>
 You find a simplified version of this on the [Developing](https://github.com/JaapDanielse/CYD_Panel/wiki/Developing) page.<br>
 
