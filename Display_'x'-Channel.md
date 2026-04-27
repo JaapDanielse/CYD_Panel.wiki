@@ -1,5 +1,5 @@
 **Controls visibility, text, text size, color and background color on the main panel**<br>
-Depending on the layout the main panel has 4 to 10 (text) display (Display_1 - Display_10).<br>
+Depending on the layout the main panel has 4 to 10 (text) displays, (Display_1 - Display_10).<br>
 The displays on the right side can be used over the full width of the display pane.<br>
 The displays on the left side have a width of half that size and, when visible, overlap the displays on the right side.<br>
 <br>
