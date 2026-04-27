@@ -6,7 +6,7 @@ _Main panel in Layout_2. Channel names in brown_<br>
 The main panel contains a number of controls and displays depending on the Layout used.<br>
 The main panel and (and the other panels too) also allow to change panel between the main-, monitor- and info-panel. (top left small buttons)<br>
 
-Using `Panel.send` or `Panel.sendf` you can instrukt the panel to show a selection of displays, buttons, sliders, led's and the ApplicationName.<br>
+Using `Panel.send` or `Panel.sendf` you can configure the panel to show a selection of displays, buttons, sliders, led's and the ApplicationName.<br>
 As soon as a panel object is addressed it becomes visible. You can set it invisible by sending a `false` to its channel.<br> 
 Because the cheap yellow display is relatively small (2.8 inch) and has only has 320 x 240 pixel, I created a set of Layouts to choose from.<br>
 
