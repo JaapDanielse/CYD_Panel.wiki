@@ -1,4 +1,4 @@
-The main panel is directly visible when the panel starts.<br> 
+The main panel is visible directly when the panel starts.<br> 
 
 <img width="835" height="612" alt="CYD_Panel MainPanel Overview" src="https://github.com/user-attachments/assets/1cc5b645-c2d3-4471-8aa2-9dbe86589c4d" /><br>
 _Main panel in Layout_2. Channel names in brown_<br>
