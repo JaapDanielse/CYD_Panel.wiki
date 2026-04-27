@@ -36,7 +36,7 @@ But if needed the type can be checked by  comparing the `Panel.vpr_type` variabl
 In handling the event using a switch function on the event (channel) is very efficient.
 
 ### Code example<br> 
-As an illustration the code needed to set a basic program using the panel as controller.<br>
+As an example the code needed to set a basic program using the panel as controller.<br>
 
 ```C
 #include "CYD_Panel.h" // includes the CYD_Panel libray
@@ -217,7 +217,7 @@ Hence the cast to `int16_t`.<br>
 There is a [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide) (4 pages with the essential data) to help you find what you need to interact with the panel.<br>
 
 I often have a need to sketch out the layout of the controls I need to use.<br>
-For this I created a set of forms covering each of the layouts. You will find them on the Quick ref page.<br> 
+For this I created a set of forms covering each of the layouts. You will find them on the Quick Reference Guide.<br> 
 
 ## See also:
 * [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)<br>
