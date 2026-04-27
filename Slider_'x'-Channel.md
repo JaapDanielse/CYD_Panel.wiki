@@ -1,7 +1,9 @@
 **Controls visibility, text, color, background color, range and initial value of sliders on the main panel**
 Depending on the layout the panel has between 3 and 9 sliders.<br>
 The sliders, in the standard layouts, each overlap two buttons.<br>
-A slider value start at the left with zero. The maximum value can be set (default 100).
+A slider value starts at the left with zero and moves to the set max at the right.<br>
+The maximum value can be set to desired value (default 100).<br>
+Since the value is always positive (from 0 to max) a negative value must be calculated from this.<br>
 Moving the slider generates a (series of) vp_int events over the Slider channel.
 The sliders < > markers can be used for single value changes.
 
