@@ -32,7 +32,7 @@
   * [PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function)
 * Examples
   * [Basic Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples)
-* Remote control
+* [Remote Control](https://github.com/JaapDanielse/CYD_Panel/wiki/Remote-Control)
 * Miscellaneous
   * [Release Notes](https://github.com/JaapDanielse/CYD_Panel/wiki/ReleaseNotes)
   * [About](https://github.com/JaapDanielse/CYD_Panel/wiki/About-CYD_Panel)
