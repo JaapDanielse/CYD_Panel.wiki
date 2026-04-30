@@ -8,9 +8,9 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |bool| Controls Display visibility. |
 |string| Sets visible and changes display text. |
-|CYD_COLOR [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_COLOR)| Changes text color. |
-|CYD_BACKCOLOR [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_COLOR)| Changes background color. |
-|CYD_FONT [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_FONT)| Changes text size. |
+|CYD_COLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_COLOR)| Changes text color. |
+|CYD_BACKCOLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_COLOR)| Changes background color. |
+|CYD_FONT, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_FONT)| Changes text size. |
 
 **Receive** 
 
