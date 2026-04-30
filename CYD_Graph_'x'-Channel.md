@@ -1,5 +1,5 @@
 **controls visibility, color, graph type, value count and graph values**<br>
-Each Layout has 3 graph objects (Graph_1 .. Graph_3). The size differs per layout.<br>
+Each Layout has 3 graph objects (CYD_Graph_1 - CYD_Graph_3). The size differs per layout.<br>
 The graph has two modes: Rolling (default) and Static.<br>
 In Rolling mode the graph moves from right to left with each new value.<br>
 In Static mode the panel only displays the graph when all values are set.<br>
@@ -15,11 +15,11 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 |Type|Description|
 |:---------|:-----------------------|
 |byte*| value / sets visible|
-|_Rolling (def.)| select Rolling mode|
-|_Static| seletc Static mode|
-|_ValueCount, int**| set number of values |
-|_Color, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Set graph color|
-|_Clear| Clear graph values |
+|CYD_ROLLING (def.)| select Rolling mode|
+|CYD_STATIC| seletc Static mode|
+|CYD_VALUECOUNT, int**| set number of values |
+|CYD_COLOR, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Set graph color|
+|CYD_CLEAR| Clear graph values |
 |bool| graph visibility|
 
 *byte or uint8_t<br>
@@ -51,3 +51,7 @@ PanelCallback(vp_channel event)
 ```
 
 ### See also:
+* [Panel.send()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.send()-Function)
+* [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
+* [Basic Examples Rolling Graph](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#rolling-graph-d)
+* [Basic Examples Static Graph](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#static-graph-e)
