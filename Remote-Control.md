@@ -33,7 +33,7 @@ setup(){
 You can also find this construction in the CYD_Panel_ESPNow/examples in the Q_Panel_demo.ino example.<br>
 
 ### Debugging
-Adding in setup(); Serial.begin(115200); Will show ESPNow connection info and errors on the Arduino IDE console.<br>
+Adding `Serial.begin(115200);` in `setup();` will show ESPNow connection info and errors on the Arduino IDE console.<br>
 
 ### Connection behavior
 When the CYD_Panel is switched on it waits for a connection on the channel set.<br>
