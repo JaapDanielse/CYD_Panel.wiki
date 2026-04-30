@@ -54,16 +54,16 @@ void loop() {
 void PanelCallback(CYD_channel event) { // panel events are sent here
 
   switch(event) { // the switch is used to detect what has happend
-    case PanelConnected: // the pannel is connected, we can configure it
-      Panel.send(Button_1, "on/off"); // write “on/off” to button_1 and make it visible
+    case CYD_PanelConnected: // the pannel is connected, we can configure it
+      Panel.send(CYD_Button_1, "on/off"); // write “on/off” to button_1 and make it visible
       break; // no more config needed for now
 
-    case Button_1: // Button_1 has been pressed
+    case CYD_Button_1: // Button_1 has been pressed
       Switch = !Switch; // set the switch variable to what it was not (true>false / false>true)
       if(Switch) // if switch is true
-        Panel.send(Display_1, "switch on"); // send “switch on” to Dispay_1
+        Panel.send(CYD_Display_1, "switch on"); // send “switch on” to Dispay_1
       else // if switch is false
-        Panel.send(Display_1, "switch off"); // send “switch off” to Dispay_1
+        Panel.send(CYD_Display_1, "switch off"); // send “switch off” to Dispay_1
       break;  // that is all for the Button_1 pressed action
 
     default: break; // if anything else comes in from the panel, do nothing
@@ -151,31 +151,31 @@ void PanelCallback(CYD_channel event)
 { 
   switch (event) // switch on the events
   {
-    case PanelConnected:
-      Panel.send(ApplicationName,"RGB Led Control"); // Set the application name
-      Panel.send(Button_12,"on/off"); // set the text on button 12
-      Panel.send(Led_12, _Color, _BLACK); // set led 12 (button 12)
-      Panel.send(Slider_1, _MaxValue, 255); // set slider 1 max value
-      Panel.send(Slider_1, _BackColor, _RED); // set slider 1 back color (looks pretty)
-      Panel.send(Slider_1,"Red"); // set slider 1 text (and make it visible)
-      Panel.send(Slider_2, _MaxValue, 255); // ...
-      Panel.send(Slider_2, _BackColor, _GREEN); 
-      Panel.send(Slider_2,"Green");
-      Panel.send(Slider_3, _MaxValue, 255);
-      Panel.send(Slider_3, _BackColor, _BLUE);
-      Panel.send(Slider_3,"Blue");
+    case CYD_PanelConnected:
+      Panel.send(CYD_ApplicationName,"RGB Led Control"); // Set the application name
+      Panel.send(CYD_Button_12,"on/off"); // set the text on button 12
+      Panel.send(CYD_Led_12, _Color, _BLACK); // set led 12 (button 12)
+      Panel.send(CYD_Slider_1, CYD_MAXVALUE, 255); // set slider 1 max value
+      Panel.send(CYD_Slider_1, CYD_BACKCOLOR, CYD_RED); // set slider 1 back color (looks pretty)
+      Panel.send(CYD_Slider_1,"Red"); // set slider 1 text (and make it visible)
+      Panel.send(CYD_Slider_2, CYD_MAXVALUE, 255); // ...
+      Panel.send(CYD_Slider_2, CYD_BACKCOLOR, CYD_GREEN); 
+      Panel.send(CYD_Slider_2,"Green");
+      Panel.send(CYD_Slider_3, CYD_MAXVALUE, 255);
+      Panel.send(CYD_Slider_3, CYD_BACKCOLOR, CYD_BLUE);
+      Panel.send(CYD_Slider_3,"Blue");
      break;
 
-    case Button_12:
+    case CYD_Button_12:
       Power = !Power; // toggle power
      break;
-    case Slider_1:
+    case CYD_Slider_1:
       Red = Panel.cydr_int; // get the slider value for red
       break;
-    case Slider_2:
+    case CYD_Slider_2:
       Green = Panel.cydr_int; // get the slider value for green
       break;
-    case Slider_3:
+    case CYD_Slider_3:
       Blue = Panel.cydr_int; // get the slider value for blue
       break;
 
@@ -184,18 +184,18 @@ void PanelCallback(CYD_channel event)
 
   // this gets executed for all events
 
-  Panel.sendf(Display_2, "Red: %03d       Green: %03d       Blue: %03d ", Red, Green, Blue );
+  Panel.sendf(CYD_Display_2, "Red: %03d       Green: %03d       Blue: %03d ", Red, Green, Blue );
   
   if(Power)
   { // Power is on
-    Panel.send(Led_12, _Color, _YELLOW); // set led 12 to yellow
+    Panel.send(CYD_Led_12, CYD_COLOR, CYD_YELLOW); // set led 12 to yellow
     analogWrite(RedPin, 255-Red); // output to the led pins (255 is off)
     analogWrite(BluePin, 255-Blue);
     analogWrite(GreenPin, 255-Green);
   }
   else
   { // power is off
-    Panel.send(Led_12, _Color, _BLACK); // 
+    Panel.send(CYD_Led_12, CYD_COLOR, CYD_BLACK); // 
     analogWrite(RedPin, 255); // turn the rgb led off (255 is off)
     analogWrite(BluePin, 255);
     analogWrite(GreenPin, 255);
@@ -205,13 +205,8 @@ void PanelCallback(CYD_channel event)
 
 ## Example Sketches
 Included in the CYD_Panel library is a set of example sketches showing you how to use the different controls.<br>
+There you can also find an improved version of the sketch described above.<br>
 There is also a demo sketch, a bit more complex, but showing you all of the Panel's the features including resetting the pannel and switching Layout.<br>
-
-## Type definitions
-Because types like `int` differ from board to board I tend to use the formal types like `int16_t`.<br>
-In many cases a cast is used to pass a value to the panel.<br>
-In this case `Panel.send(_Graph_1, _MaxValue, (int16_t) 100);`  the value 100 would become an `int` which is on ESP32 and ESP8266 an `int32_t`.<br>
-Hence the cast to `int16_t`.<br>
 
 ## Quick Ref and Panel Layout Forms
 There is a [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide) (4 pages with the essential data) to help you find what you need to interact with the panel.<br>
