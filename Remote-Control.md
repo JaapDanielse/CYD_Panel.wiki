@@ -17,9 +17,16 @@ This is also the only thing that needs to change when developing for a remote co
 Default the channel used is channel 1. You may want to set a different channel.<br>
 This <i>must be set to the same channel</i> on both the Panel and the Panel-client.<br>
 On the Panel side you can change the value of `const int WiFiChannel = 1;` in the AA_ESPNow_Connection.ino just below the #includes.<br>
-On the Panel-client side you must add `WiFiChannel = <your channel>;`.<br>
+On the Panel-client side you must add `WiFiChannel = <your channel>;` within `Setup()` before `Panel.begin()`.<br>
 The available channels are 1 - 14 where 14 is not legal in some countries (including Europe).<br>
 
+### Example:
+```C
+setup(){
+  WifiChannel = 6;
 
+  Panel.begin();
+}
+```
 
-
+You can also find this construction in the CYD_Panel_ESPNow/examples in the Q_Panel_demo.ino example.<br>
