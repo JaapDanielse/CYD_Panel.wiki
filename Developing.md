@@ -10,16 +10,16 @@ Now you need to initialize the library port object by adding `Panel.begin();` in
 To tell the panel what to do a set of channels to each of the controls is provided.<br>
 You will find a page for each channel and a specification of the data you can send over the channel.<br>
 Each Panel has its own set of (reserved) channels. In the pages describing each panel you will find a list.<br> 
-[PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Connected), 
-[Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset-Channel),
-[ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/ApplicationName-Channel),
-[Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Display_'x'-Channel),
-[Button_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Button_'x'-Channel),
-[Led_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Led_'x'-Channel),
-[Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel),
-[Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel),
-[MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel),
-[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br>
+[CYD_PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Panel-Connected), 
+[CYD_Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Reset-Channel),
+[CYD_ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_ApplicationName-Channel),
+[CYD_Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Display_'x'-Channel),
+[CYD_Button_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Button_'x'-Channel),
+[CYD_Led_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Led_'x'-Channel),
+[CYD_Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Slider_'x'-Channel),
+[CYD_Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel),
+[CYD_MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_MonitorField_'x'-Channel),
+[CYD_InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_InfoPanel-Channel)<br>
 The channels are also listed in the wiki sidebar.<br>
 
 ### Sending data to the panel
