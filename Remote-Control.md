@@ -1,3 +1,5 @@
+<img alt="CYD_Panel_ESPNow Banner" src="https://github.com/user-attachments/assets/7ec4566f-d60f-4f40-9514-9ab36c3b1368" /><br>
+
 **Using the CYD_Panel_ESPNow library and a connection sketch the Panel can be used as a remote control.**<br>
 You can download the CYD_Panel_ESPNow library here [CYD_Panel_ESPNow](https://github.com/JaapDanielse/CYD_Panel_ESPNow).<br>
 
