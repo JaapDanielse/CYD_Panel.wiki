@@ -17,10 +17,10 @@ In this application the panel has only one button which controls the "process" a
 [Panel.receive()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.receive()-Function), 
 [PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function), 
 [Panel.send()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.send()-Function), 
-[ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/ApplicationName-Channel), 
-[Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Display_'x'-Channel), 
-[Button_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Button_'x'-Channel), 
-[Led_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Led_'x'-Channel), 
+[CYD_ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_ApplicationName-Channel), 
+[CYD_Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Display_'x'-Channel), 
+[CYD_Button_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Button_'x'-Channel), 
+[CYD_Led_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Led_'x'-Channel), 
 
 
 ### Slider (B)
@@ -31,7 +31,7 @@ New components:<br>
 * Setting a slider initial value: `Panel.send(Slider_2, Factor);` 
 * Getting a value from a slider: `case Slider_1: Factor = Panel.cydr_int` 
 
-[Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel), 
+[CYD_Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Slider_'x'-Channel), 
 [Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function), 
 
 ### Monitor-Info (C)
@@ -42,9 +42,8 @@ New components:<br>
  * Write to the InfoPanel Title 'Panel.send(InfoPanel, _Title, "test");`
  * Write to the InfoPanel Title 'Panel.send(InfoPanel, "test");`
 
-[MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel),
-[InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel),
-[InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoTitle-Channel)<br>
+[CYD_MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_MonitorField_'x'-Channel),
+[CYD_InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_InfoPanel-Channel),
 
 ### Rolling Graph (D)
 The Panel supports two modes of of graphic representation: the static graph (next example) and the static graph.<br>
@@ -55,7 +54,7 @@ New components:<br>
 * Set the color of the graph line `Panel.send(Graph_1, _Color, _YELLOW);'
 * Write a value to the graph `Panel.send(Graph_1, (byte) 127);` (must be a byte)
 
-[Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)<br>
+[CYD_Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel)<br>
 
 ### Static Graph (E)
 The Panel the static graph is similar to the rolling graph but it displays values only after all have been sent to the graph object.<br>
@@ -64,8 +63,8 @@ New components:<br>
 * Set the mode to "static" `Panel.send(Graph_1, _Static);'<br>
 * Set the number of data values for the graph `Panel.send(Graph_1, _ValueCount, (int16_t) 80);' (80 is max value)<br>
 
-[Graph_'x', _Static](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
-[Graph_'x', _ValueCount](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
+[CYD_Graph_'x', CYD_STATIC](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel)
+[CYD_Graph_'x', CYD_VALUECOUNT](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel)
 
 <hr>
 
@@ -93,6 +92,6 @@ This Panel Demo was created to have test sketch that uses all available function
 The Panel Demo sketch uses all layouts by switching from one to the next controlled by a button.<br>
 In the code are several "tricks" you can use to control your panel as you desire.<br>
 If you still have questions please reach out to me via the CYD_Panel project in the Arduino Project Hub!<br>
-[Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset)
+[CYD_Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Reset-Channel)
 
 
