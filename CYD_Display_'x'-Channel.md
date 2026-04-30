@@ -1,5 +1,5 @@
 **Controls visibility, text, text size, color and background color on the main panel**<br>
-Depending on the layout the main panel has 4 to 10 (text) displays, (Display_1 - Display_10).<br>
+Depending on the layout the main panel has 4 to 10 (text) displays, (CYD_Display_1 - CYD_Display_10).<br>
 The displays on the right side can be used over the full width of the display pane.<br>
 The displays on the left side have a width of half that size and, when visible, overlap the displays on the right side.<br>
 <br>
@@ -12,9 +12,9 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |bool| Controls Display visibility. |
 |string| Sets visible and changes display text. |
-|[_Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
-|[_BackColor](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes background color. |
-|[_Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes text size. |
+|[CYD_COLOR](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
+|[CYD_BACKCOLOR](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes background color. |
+|[CYD_FONT](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes text size. |
 
 **Receive** 
 
@@ -29,26 +29,26 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ```C
 
 void InitPanel() {
-Panel.send(Display_1, _Color, _BLACK); 
-Panel.send(Display_1, _BackColor, _YELLOW); 
-Panel.send(Display_1, _Font, _SMALL); 
-Panel.sendf(Display_1, "Sensor value: %d//%d", SensorValue, ValueCount ); 
-Panel.send(Display_2, "Click me!"); 
+Panel.send(CYD_Display_1, CYD_COLOR, CYD_BLACK); 
+Panel.send(CYD_Display_1, CYD_BACKCOLOR, CYD_YELLOW); 
+Panel.send(CYD_Display_1, CYD_FONT, CYD_SMALL); 
+Panel.sendf(CYD_Display_1, "Sensor value: %d//%d", SensorValue, ValueCount ); 
+Panel.send(CYD_Display_2, "Click me!"); 
 }
 
 PanelCallback(vp_channel event) { 
   switch (event) {
-    case PanelConnected: InitPanel(); break;
+    case CYD_PanelConnected: InitPanel(); break;
  
-    case Display_2: 
-      Panel.send(Display_2, "Display 2 clicked"); 
+    case CYD_Display_2: 
+      Panel.send(CYD_Display_2, "Display 2 clicked"); 
       break; 
     ...
   } 
 } 
 ```
 
-As shown for Display_1 the sendf() function is particularly useful for displaying (multiple) values and text.<br> 
+As shown for CYD_Display_1 the sendf() function is particularly useful for displaying (multiple) values and text.<br> 
 
 ### See also:
 
