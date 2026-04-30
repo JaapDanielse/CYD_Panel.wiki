@@ -21,3 +21,5 @@ void setup() {
 }
 ```
 ### See also
+* [CYD_PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_PanelConnected-Channel) 
+* [Reset (channel)](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset-Channel)
