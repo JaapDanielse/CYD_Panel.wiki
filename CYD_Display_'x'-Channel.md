@@ -51,4 +51,7 @@ PanelCallback(vp_channel event) {
 As shown for CYD_Display_1 the sendf() function is particularly useful for displaying (multiple) values and text.<br> 
 
 ### See also:
-
+* [Panel.send()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.send()-Function)
+* [Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function)
+* [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
+* [Basic Examples Button](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#button-a)
