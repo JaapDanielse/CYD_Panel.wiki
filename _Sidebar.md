@@ -17,7 +17,7 @@
   * [CYD_Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel)
 * [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Monitor-Panel)
 * Monitor Panel Channels
-  * [MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/MonitorField_'x'-Channel)
+  * [CYD_MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_MonitorField_'x'-Channel)
 * [Info-Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Info-Panel)
 * Info Panel Channels / Param
   * [InfoPanel (channel)](https://github.com/JaapDanielse/CYD_Panel/wiki/InfoPanel-Channel)
