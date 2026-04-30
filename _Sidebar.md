@@ -9,9 +9,9 @@
 * [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel)
 * [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
 * Main Panel Channels
-  * [ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/ApplicationName-Channel)
-  * [Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Display_'x'-Channel)
-  * [Button_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Button_'x'-Channel)
+  * [CYD_ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_ApplicationName-Channel)
+  * [CYD_Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Display_'x'-Channel)
+  * [CYD_Button_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Button_'x'-Channel)
   * [Led_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Led_'x'-Channel)
   * [Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Slider_'x'-Channel)
   * [Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/Graph_'x'-Channel)
