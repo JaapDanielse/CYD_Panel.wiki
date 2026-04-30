@@ -50,3 +50,6 @@ Panel.sendf(CYD_Display_1, “Value %.4f”, 12.3456); // output 12.3456
 ```
 
 ### See also:
+ * [PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function)
+ * [Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function)
+ * [Basic Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples)
