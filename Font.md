@@ -13,3 +13,4 @@ Text size special string can be used for Display_'x', Button_'x'<br>
 ```
 
 ### See also
+* [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)
