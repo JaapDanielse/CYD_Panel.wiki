@@ -13,7 +13,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 |Type|Description|
 |:---------|:-----------------------|
 |bool| Sets button visibility|
-|_Color, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
+|CYD_COLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
 
 
 **Receive** 
@@ -25,8 +25,8 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 ### Example:
 ```C
 ...
-  Panel.send(Led_1, _Color,  _YELLOW); // set led 1 yellow
-  Panel.send(Led_2, false);  // set led 2 invisible
+  Panel.send(CYD_Led_1, CYD_COLOR,  CYD_YELLOW); // set led 1 yellow
+  Panel.send(CYD_Led_2, false);  // set led 2 invisible
 ...
 ```
 ### See also:
