@@ -28,8 +28,8 @@ In Panel.vpr_type you can find the type oft the variable received. As shown in t
 Types indicated in cydr_type.
 |cyd_type| variable type|
 |:------------|:-------|
-|cyd_void |indicates void event|
-|cyd_int |indicates int16_t|
+|CYD_void |indicates void event|
+|CYD_int |indicates int16_t|
 
 
 
