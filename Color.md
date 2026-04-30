@@ -21,7 +21,7 @@ Color names can be used to set _Color and _BackColor on Display, Button, Led and
 ```C
 ...
 Panel.send(CYD_Button_1, CYD_COLOR, CYD_PINK);
-Panel.send(CYD_Button_1, CYD_COLOR, CYD_GREEN);
+Panel.send(CYD_Button_1, CYD_BACKCOLOR, CYD_GREEN);
 ...
 ```
 
