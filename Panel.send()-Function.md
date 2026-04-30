@@ -30,3 +30,5 @@ The documentation for the different channels specifies which overload is require
 ```
 
 ### See also:
+ * [PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function)
+ * [Basic Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples)
