@@ -66,16 +66,16 @@ void PanelCallback(CYD_Channel event) // panel events are sent here
 {
   switch(event) 
   { // the switch is used to detect what has happend
-    case PanelConnected: // the pannel is connected, we can configure it 
-      Panel.send(Button_1, “on/off“); // write “on/off” to button_1 and make it visible
+    case CYD_PanelConnected: // the pannel is connected, we can configure it 
+      Panel.send(CYD_Button_1, “on/off“); // write “on/off” to button_1 and make it visible
       break; // no more config needed for now
 
-    case Button_1: // Button_1 has been pressed
+    case CYD_Button_1: // Button_1 has been pressed
       switch = !switch; // set the switch variable to what it was not (true>false / false>true)
       if(switch) // if switch is true
-        Panel.send(Display_1, “switch on”); // send “switch on” to Dispay_1
+        Panel.send(CYD_Display_1, “switch on”); // send “switch on” to Dispay_1
       else // if switch is false
-        Panel.send(Display_1, “switch off”); // send “switch off” to Dispay_1
+        Panel.send(CYD_Display_1, “switch off”); // send “switch off” to Dispay_1
       break; // that is all for the Button_1 pressed action
  
      default: break; // if anything else comes in from the panel, do nothing
