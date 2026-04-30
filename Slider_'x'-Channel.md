@@ -16,11 +16,11 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |bool| Sets slider visibility. |
 |string| Sets visible and changes slider label text. |
-|_MaxValue, int*| Sets slider maximum value. |
+|CYD_MAXVALUE, int*| Sets slider maximum value. |
 |int*| sets slider initial value. |
-|_Color, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Sets slider text color |
-|_BackColor, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Sets slider's slider pad color. |
-|_Font, [font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes slider's text size. (_SMALL, _NORMAL, _BIG) |
+|CYD_COLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Sets slider text color |
+|CYD_BACKCOLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Sets slider's slider pad color. |
+|CYD_FONT, [Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes slider's text size. (_SMALL, _NORMAL, _BIG) |
 
 *can be int, in16_t or int32_t
 
@@ -34,15 +34,15 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ### Example:
 
 ```C
-Panel.send(Slider_1, "Value"); // set slider text
-Panel.send(Slider_1, _BackColor, _YELLOW); // set slider's slider pad color
-Panel.send(Slider_1, MaxValue, 120); // set slider max value
-Panel.send(Slider_1, 60); // set slider initial value
+Panel.send(CYD_Slider_1, "Value"); // set slider text
+Panel.send(CYD_Slider_1, CYD_BACKCOLOR, _YELLOW); // set slider's slider pad color
+Panel.send(CYD_Slider_1, CYD_MAXVALUE, 120); // set slider max value
+Panel.send(CYD_Slider_1, 60); // set slider initial value
 
 PanelCallback(vp_channel event) {  
   switch (event) { 
-    case Slider_1:
-      Panel.sendf(Display_1, "Slider 1 value: %d", Panel.cydr_int);
+    case CYD_Slider_1:
+      Panel.sendf(CYD_Display_1, "Slider 1 value: %d", Panel.cydr_int);
       break;
     ...
   }
