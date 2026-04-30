@@ -8,7 +8,7 @@ Very simple example just to demonstrate how the basics work. The main components
 * Initializing the panel connection `Panel.begin();`
 * Receiving data from the panel: `Panel.receive();` and `PanelCallback();`
 * Setting up your panel configurartion: `PanelConnected` (event)
-* Sending data to the panel `Panel.send();` Using the channels: ApplicationName, Button_1, Display_1, and Led_1.
+* Sending data to the panel `Panel.send();` Using the channels: CYD_ApplicationName, CYD_Button_1, CYD_Display_1, and CYD_Led_1.
 
 In this application the panel has only one button which controls the "process" a random number being displayed on one of the panels displays.<br>
 
@@ -26,10 +26,10 @@ In this application the panel has only one button which controls the "process" a
 ### Slider (B)
 The slider example extends the button example by adding a slider which controls a multiplication factor.<br>
 New components:<br>
-* Setting a slider text: `Panel.send(Slider_2, "factor");` 
-* Setting a slider MaxValue: `Panel.send(Slider_2, _MaxValue, (int16_t) 100);`  
-* Setting a slider initial value: `Panel.send(Slider_2, Factor);` 
-* Getting a value from a slider: `case Slider_1: Factor = Panel.cydr_int` 
+* Setting a slider text: `Panel.send(CYD_Slider_2, "factor");` 
+* Setting a slider MaxValue: `Panel.send(CYD_Slider_2, CYD_MAXVALUE, 100);`  
+* Setting a slider initial value: `Panel.send(CYD_Slider_2, Factor);` 
+* Getting a value from a slider: `case CYD_Slider_1: Factor = Panel.cydr_int` 
 
 [CYD_Slider_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Slider_'x'-Channel), 
 [Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function), 
@@ -39,19 +39,18 @@ The Monitor-Info example is again an extension of the previous example.<br>
 This time addition is the use of the monitor fields and the InfoPanel.<br>
 New components:<br>
  * Write to the Monitor fields 'Panel.send(MonitorField_1, "test");`
- * Write to the InfoPanel Title 'Panel.send(InfoPanel, _Title, "test");`
- * Write to the InfoPanel Title 'Panel.send(InfoPanel, "test");`
+ * Write to the InfoPanel Title 'Panel.send(InfoPanel, CYD_TITLE, "test");`
+ * Write to the InfoPanel Text 'Panel.send(InfoPanel, "test");`
 
 [CYD_MonitorField_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_MonitorField_'x'-Channel),
-[CYD_InfoPanel, _InfoTitle](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_InfoPanel-Channel),
+[CYD_InfoPanel](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_InfoPanel-Channel),
 
 ### Rolling Graph (D)
 The Panel supports two modes of of graphic representation: the static graph (next example) and the static graph.<br>
 The rolling graph (default) displays values as they are sent to the graph object.<br>
 
 New components:<br>
-* Set the color of the graph line `Panel.send(Graph_1, _Color, _YELLOW);'
-* Set the color of the graph line `Panel.send(Graph_1, _Color, _YELLOW);'
+* Set the color of the graph line `Panel.send(CYD_Graph_1, CYD_COLOR, CYD_YELLOW);'
 * Write a value to the graph `Panel.send(Graph_1, (byte) 127);` (must be a byte)
 
 [CYD_Graph_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel)<br>
@@ -60,10 +59,10 @@ New components:<br>
 The Panel the static graph is similar to the rolling graph but it displays values only after all have been sent to the graph object.<br>
 
 New components:<br>
-* Set the mode to "static" `Panel.send(Graph_1, _Static);'<br>
-* Set the number of data values for the graph `Panel.send(Graph_1, _ValueCount, (int16_t) 80);' (80 is max value)<br>
+* Set the mode to "static" `Panel.send(CYD_Graph_1, CYD_STATIC);'<br>
+* Set the number of data values for the graph `Panel.send(CYD_Graph_1, CYD_VALUECOUNT, 80);' (80 is max value)<br>
 
-[CYD_Graph_'x', CYD_STATIC](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel)
+[CYD_Graph_'x', CYD_STATIC](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel), 
 [CYD_Graph_'x', CYD_VALUECOUNT](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Graph_'x'-Channel)
 
 <hr>
