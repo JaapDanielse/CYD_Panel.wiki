@@ -14,11 +14,11 @@ _Reserved to the Application Controls
 
 ### Example:
 ```C
-Panel.send(Reset);
+Panel.send(CYD_Reset);
 ```
 ### Example:
 ```C
-Panel.send(Reset, _LAYOUT_2);
+Panel.send(CYD_Reset, CYD_LAYOUT_2);
 ```
 
 ### See also:
