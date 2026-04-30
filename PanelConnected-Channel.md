@@ -1,4 +1,4 @@
-**On connection the panel generates a (void) PannelConnected event**<br>
+**On connection the panel generates a (void) CYD_PannelConnected event**<br>
 This allows the Application to initialize the panel.<br>
 
 _Reserved to the [Application Controls](https://github.com/JaapDanielse/VirtualPanel/wiki/Application-Controls)_
@@ -17,8 +17,8 @@ Normal use in callback routine:<br>
 ```C
 PanelCallback(CYD_channel event) { 
   switch (event) {
-    case PanelConnected:
-      Panel.sendf(Button_1, "on\noff");
+    case CYD_PanelConnected:
+      Panel.sendf(CYD_Button_1, "on\noff");
       break;
     ...
   }
