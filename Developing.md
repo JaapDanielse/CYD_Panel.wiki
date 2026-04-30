@@ -10,7 +10,7 @@ Now you need to initialize the library port object by adding `Panel.begin();` in
 To tell the panel what to do a set of channels to each of the controls is provided.<br>
 You will find a page for each channel and a specification of the data you can send over the channel.<br>
 Each Panel has its own set of (reserved) channels. In the pages describing each panel you will find a list.<br> 
-[CYD_PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Panel-Connected-Channel), 
+[CYD_PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_PanelConnected-Channel), 
 [CYD_Reset](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Reset-Channel),
 [CYD_ApplicationName](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_ApplicationName-Channel),
 [CYD_Display_'x'](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Display_'x'-Channel),
