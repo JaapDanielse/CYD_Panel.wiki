@@ -5,7 +5,7 @@ Writing the title will also clear all the text lines.<br>
 The text lines are filled consecutive with each call.<br>
 When the last line is reached the first will be overwritten.<br>
 
-**Only Panel.send()!**
+**Only Panel.send()!**<br>
 Since the info Panel is intended to display static information which must be sent to the panel.<br>
 To prevent copying data to the InfoPanel object you can only use the Panel.send() function to display data on the InfoPanel.<br>
 This, in effect, only stores the pointer to the const char string in your code.<br>
