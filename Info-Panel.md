@@ -1,6 +1,6 @@
 InfoPanel allows the developer to create an "about message" and/or instructions for the user.<br>
 
-<img width="347" height="288" alt="CYD_Panel InfoPanel Screen" src="https://github.com/user-attachments/assets/e6252bcf-c284-4716-a6ce-ed685b20b016" />
+<img alt="CYD_Panel InfoPanel" src="https://github.com/user-attachments/assets/c809aa29-96c6-4545-a6ac-9c86efc0865b" />
 
 ## Info Panel Controls
 ### InfoPanel, _InfoTitle
