@@ -1,6 +1,6 @@
 The main panel is visible directly when the panel starts.<br> 
-
-<img width="835" height="612" alt="CYD_Panel MainPanel Overview" src="https://github.com/user-attachments/assets/1cc5b645-c2d3-4471-8aa2-9dbe86589c4d" /><br>
+<img width="861" height="612" alt="CYD_Panel MainPanel Controls" src="https://github.com/user-attachments/assets/a908b712-d2cf-46cf-94f4-8e5ce801cae9" />
+<br>
 _Main panel in Layout_2. Channel names in brown_<br>
 
 The main panel contains a number of controls and displays depending on the Layout used.<br>
