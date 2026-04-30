@@ -2,26 +2,26 @@ Color names can be used to set _Color and _BackColor on Display, Button, Led and
 
 |Color name|Color|
 |:----------|:-----:|
-| _BLACK|$\color{#000}{\textsf{█}}$|
-| _GRAY|$\color{#999}{\textsf{█}}$|
-| _PURPLE|$\color{#909}{\textsf{█}}$|
-| _PINK|$\color{#f0f}{\textsf{█}}$|
-| _LBLUE|$\color{#8cf}{\textsf{█}}$|
-| _BLUE|$\color{#55f}{\textsf{█}}$|
-| _DBLUE|$\color{#009}{\textsf{█}}$|
-| _GREEN|$\color{#0c0}{\textsf{█}}$|
-| _YELLOW|$\color{#fc0}{\textsf{█}}$|
-| _ORANGE|$\color{#fa0}{\textsf{█}}$|
-| _RED|$\color{#f00}{\textsf{█}}$|
-| _BROWN|$\color{#a70}{\textsf{█}}$|
-| _WHITE|$\color{#fff}{\textsf{█}}$|
+| CYD_BLACK|$\color{#000}{\textsf{█}}$|
+| CYD_GRAY|$\color{#999}{\textsf{█}}$|
+| CYD_PURPLE|$\color{#909}{\textsf{█}}$|
+| CYD_PINK|$\color{#f0f}{\textsf{█}}$|
+| CYD_LBLUE|$\color{#8cf}{\textsf{█}}$|
+| CYD_BLUE|$\color{#55f}{\textsf{█}}$|
+| CYD_DBLUE|$\color{#009}{\textsf{█}}$|
+| CYD_GREEN|$\color{#0c0}{\textsf{█}}$|
+| CYD_YELLOW|$\color{#fc0}{\textsf{█}}$|
+| CYD_ORANGE|$\color{#fa0}{\textsf{█}}$|
+| CYD_RED|$\color{#f00}{\textsf{█}}$|
+| CYD_BROWN|$\color{#a70}{\textsf{█}}$|
+| CYD_WHITE|$\color{#fff}{\textsf{█}}$|
 
 
 ### Example:
 ```C
 ...
-Panel.send(Button_1, _Color, _PINK);
-Panel.send(Button_1, _BackColor, _GREEN);
+Panel.send(CYD_Button_1, CYD_COLOR, CYD_PINK);
+Panel.send(CYD_Button_1, CYD_COLOR, CYD_GREEN);
 ...
 ```
 
