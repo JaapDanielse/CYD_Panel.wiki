@@ -1,6 +1,7 @@
 ### Panel Overview
-Overview of the main panel controls.<br>
-<img width="672" height="408" alt="CYD_Panel MainPanel Controls" src="https://github.com/user-attachments/assets/79f4667e-7122-4e83-b529-2c70a1cb7705" /><br>
+Overview of the  main panel controls.<br>
+<img width="812" height="419" alt="CYD_Panel Channel Attributes" src="https://github.com/user-attachments/assets/a9484a71-312f-4605-a179-e83dc1005b12" />
+<br>
 Channel names in brown. Numbered channels: first number in blue "to range" between brackets.<br>
 
 ### Application Name
