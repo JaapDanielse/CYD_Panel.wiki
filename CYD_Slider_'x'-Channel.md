@@ -50,3 +50,8 @@ PanelCallback(vp_channel event) {
 ```
 
 ### See also:
+
+* [Panel.send()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.send()-Function)
+* [Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function)
+* [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
+* [Basic Examples Slider](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#slider-b)
