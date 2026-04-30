@@ -17,15 +17,15 @@ The documentation for the different channels specifies which overload is require
 ### Examples:
 
 ```C
-  Panel.send(Display_1, true);
-  Panel.send(Display_1, _Color, _RED);
-  Panel.send(Display_1, _BackColor, _YELLOW);
-  Panel.send(Display_1, _Font, _BIG);
-  Panel.send(Display_1, "Text");
-  Panel.send(Slider_1, _MaxValue, (int16_t) 120); // slider maximum value
-  Panel.send(Slider_1, (int16_t) 60); // slider initial value
-  Panel.send(Slider_1, "set value"); // slider text
-  Panel.send(Display_1, false); // hide display 1
+  Panel.send(CYD_Display_1, true);
+  Panel.send(CYD_Display_1, CYD_COLOR, CYD_RED);
+  Panel.send(CYD_Display_1, CYD_BACKCOLOR, CYD_YELLOW);
+  Panel.send(CYD_Display_1, CYD_FONT, CYD_BIG);
+  Panel.send(CYD_Display_1, "Text");
+  Panel.send(CYD_Slider_1, CYD_MAXVALUE, 120); // slider maximum value
+  Panel.send(CYD_Slider_1, 60); // slider initial value
+  Panel.send(CYD_Slider_1, "set value"); // slider text
+  Panel.send(CYD_Display_1, false); // hide display 1
 
 ```
 
