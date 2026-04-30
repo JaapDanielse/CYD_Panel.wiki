@@ -33,7 +33,7 @@ PanelCallback(vp_channel event) {
     case CYD_PanelConnected: InitPanel(); break;
  
     case CYD_MonitorField_1: 
-      Panel.send(MonitorField_2, "MonitorField 1 clicked"); 
+      Panel.send(CYD_MonitorField_2, "MonitorField 1 clicked"); 
       break; 
     ...
   } 
