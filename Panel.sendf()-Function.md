@@ -42,11 +42,11 @@ _%[flags][width]specifier_
 ### Examples:
 
 ```C
-Panel.sendf(Display_1, “Test %d”, 10) // output: Test 10
-Panel.sendf(Display_1, “Test %03d”, 10) // output: Test 010
-Panel.sendf(Display_1, “Test %+d”, 10) // output: Test +10
-Panel.sendf(Display_1, “Value %f”, 12.3456); // output: Value 12.34
-Panel.sendf(Display_1, “Value %.4f”, 12.3456); // output 12.3456
+Panel.sendf(CYD_Display_1, “Test %d”, 10) // output: Test 10
+Panel.sendf(CYD_Display_1, “Test %03d”, 10) // output: Test 010
+Panel.sendf(CYD_Display_1, “Test %+d”, 10) // output: Test +10
+Panel.sendf(CYD_Display_1, “Value %f”, 12.3456); // output: Value 12.34
+Panel.sendf(CYD_Display_1, “Value %.4f”, 12.3456); // output 12.3456
 ```
 
 ### See also:
