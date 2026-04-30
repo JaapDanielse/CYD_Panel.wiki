@@ -8,9 +8,9 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |:---------|:-----------------------|
 |bool| Controls Display visibility. |
 |string| Sets visible and changes display text. |
-|[_Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
-|[_BackColor](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes background color. |
-|[_Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes text size. |
+|[CYD_COLOR](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_COLOR)| Changes text color. |
+|[CYD_BACKCOLOR](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_COLOR)| Changes background color. |
+|[CYD_FONT](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_FONT)| Changes text size. |
 
 **Receive** 
 
@@ -25,17 +25,17 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 ```C
 
 void InitPanel() {
-Panel.send(ApplicationName, _Color, _BLACK); 
-Panel.send(ApplicationName, _Font, _SMALL); 
-Panel.send(ApplicationName, "My Application"); 
+Panel.send(CYD_ApplicationName, CYD_COLOR, CYD_BLACK); 
+Panel.send(CYD_ApplicationName, CYD_FONT, CYD_SMALL); 
+Panel.send(CYD_ApplicationName, "My Application"); 
 }
 
 PanelCallback(vp_channel event) { 
   switch (event) {
-    case PanelConnected: InitPanel(); break;
+    case CYD_PanelConnected: InitPanel(); break;
  
-    case ApplicationName: 
-      Panel.send(Display_1, "Application Name clicked"); 
+    case CYD_ApplicationName: 
+      Panel.send(CYD_Display_1, "Application Name clicked"); 
       break; 
     ...
   } 
