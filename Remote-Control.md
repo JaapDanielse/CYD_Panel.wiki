@@ -1,5 +1,5 @@
 **Using the CYD_Panel_ESPNow library and a connection sketch the Panel can be used as a remote control.**<br>
-You can download the CYD_Panel_ESPNow library here [CYD_Panel_ESPNow]().<br>
+You can download the CYD_Panel_ESPNow library here [CYD_Panel_ESPNow](https://github.com/JaapDanielse/CYD_Panel_ESPNow).<br>
 
 To avoid confusion let's call the CYD_Panel "Panel" and the MCU using the Panel the "Panel-client".<br>
 
