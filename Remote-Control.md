@@ -34,6 +34,7 @@ You can also find this construction in the CYD_Panel_ESPNow/examples in the Q_Pa
 
 ### Debugging
 Adding `Serial.begin(115200);` in `setup();` will show ESPNow connection info and errors on the Arduino IDE console.<br>
+
 **_Example:_**
 ```C
 setup(){
