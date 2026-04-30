@@ -22,7 +22,7 @@ On the Panel side you can change the value of `const int WiFiChannel = 1;` in th
 On the Panel-client side you must add `WiFiChannel = <your channel>;` within `Setup()` before `Panel.begin()`.<br>
 The available channels are 1 - 14 where 14 is not legal in some countries (including Europe).<br>
 
-### Example:
+**_Example:_**
 ```C
 setup(){
   WifiChannel = 6;
@@ -30,5 +30,17 @@ setup(){
   Panel.begin();
 }
 ```
-
 You can also find this construction in the CYD_Panel_ESPNow/examples in the Q_Panel_demo.ino example.<br>
+
+### Debugging
+Adding in setup(); Serial.begin(115200); Will show ESPNow connection info and errors on the Arduino IDE console.<br>
+
+### Connection behavior
+When the CYD_Panel is switched on it waits for a connection on the channel set.<br>
+When the client is started sends a pairing request.<br>
+If the Panel receives a pairing request with the right version id. It responds with a pairing request back to the client.<br>
+The Panel and client are now paired.<br>
+The panel will only connect with this client until it is reset.<br>
+The paired client may be reset or reloaded and will reconnect directly after boot.<br>
+This prevents (most) unwanted connections when working with multiple pannels.<br>
+
