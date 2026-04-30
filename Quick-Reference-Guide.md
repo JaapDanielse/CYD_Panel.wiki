@@ -2,9 +2,6 @@
 [CYD_Panel QuickReference_V1.2.pdf](https://github.com/user-attachments/files/27244431/CYD_Panel.QuickReference_V1.2.pdf)<br>
 Layout configuration design help [CYD_Panel Layout Form.pdf](https://github.com/user-attachments/files/27243630/CYD_Panel.Layout.Form.pdf)<br>
 
-
-
-
 <img width="724" height="1024" alt="1777555360141-f6658634-4fa9-42c2-a23b-9cf2b5e96e922_1" src="https://github.com/user-attachments/assets/2c574c23-19da-403b-95d6-51d75f168385" />
 <hr>
 <img width="724" height="1024" alt="1777555360141-f6658634-4fa9-42c2-a23b-9cf2b5e96e922_2" src="https://github.com/user-attachments/assets/6dcb3642-13c9-4c41-b7a5-9b0ea0b3beaf" />
@@ -12,8 +9,6 @@ Layout configuration design help [CYD_Panel Layout Form.pdf](https://github.com/
 <img width="724" height="1024" alt="1777555360141-f6658634-4fa9-42c2-a23b-9cf2b5e96e922_3" src="https://github.com/user-attachments/assets/4c28b54a-3679-4eee-9dcb-def1e16ad2ff" />
 <hr>
 <img width="724" height="1024" alt="1777555360141-f6658634-4fa9-42c2-a23b-9cf2b5e96e922_4" src="https://github.com/user-attachments/assets/1564a5e6-d8b0-4e9e-bc53-b76fd2ed629d" />
-
-
 
 
 
