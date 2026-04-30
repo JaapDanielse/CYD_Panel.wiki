@@ -1,4 +1,5 @@
-<img alt="CYD_Panel Banner" src="https://github.com/user-attachments/assets/a8361c93-649a-4ada-b093-41546465ad85" /><br>
+
+<img alt="CYD_Panel Banner" src="https://github.com/user-attachments/assets/459c2a90-07a5-4a62-9d36-7b05db95afc7" /><br>
 
 # Cheap Yellow Display (remote) Experiment Control Panel
 **Current release: _CYD_Panel V1.0.0 (April 2026)_** See: 
