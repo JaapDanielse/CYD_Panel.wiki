@@ -1,4 +1,5 @@
-**Quick Reference Guide** (4 pages with the most important data) [CYD_Panel QuickReference_V1.0.pdf](https://github.com/user-attachments/files/26456037/CYD_Panel.QuickReference_V1.0.pdf)<br>
+**Quick Reference Guide** (4 pages with the most important data)
+[CYD_Panel QuickReference_V1.2.pdf](https://github.com/user-attachments/files/27244431/CYD_Panel.QuickReference_V1.2.pdf)<br>
 Layout configuration design help [CYD_Panel Layout Form.pdf](https://github.com/user-attachments/files/27243630/CYD_Panel.Layout.Form.pdf)<br>
 
 <img width="724" height="1024" alt="CYD_Panel QuickRef Page 1" src="https://github.com/user-attachments/assets/333d7d77-3512-4f19-a14a-2c62eff9c326" />
