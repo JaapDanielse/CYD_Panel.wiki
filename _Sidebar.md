@@ -4,7 +4,7 @@
 * [Quick Reference Guide](https://github.com/JaapDanielse/CYD_Panel/wiki/Quick-Reference-Guide)
 * Panel Controls
   * [Panel Variables](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel-Variables)
-  * [PanelConnected (channel)](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelConnected-Channel) 
+  * [CYD_PanelConnected](https://github.com/JaapDanielse/CYD_Panel/wiki/CDY_PanelConnected-Channel) 
   * [Reset (channel)](https://github.com/JaapDanielse/CYD_Panel/wiki/Reset-Channel)
 * [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel)
 * [Main Panel Controls](https://github.com/JaapDanielse/CYD_Panel/wiki/Main-Panel-Controls)
