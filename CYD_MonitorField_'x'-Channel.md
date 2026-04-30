@@ -45,4 +45,4 @@ As shown for MonitorField_1 the sendf() function is particularly useful for disp
 ### See also:
 * [Panel.send()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.send()-Function)
 * [Panel.sendf()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.sendf()-Function)
-* [Basic Examples Button](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#button-a)
+* [Basic Examples Monitor-Info](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#monitor-info-c)
