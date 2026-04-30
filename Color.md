@@ -25,11 +25,8 @@ Panel.send(CYD_Button_1, CYD_BACKCOLOR, CYD_GREEN);
 ...
 ```
 
-
-
-
 ### See also:
-
+* [Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)
 
 
 
