@@ -1,6 +1,6 @@
 **Controls the contents of the InfoPanel**<br>
 The InfoPanel has a Title line and 9 text lines<br>
-The title can be written through the `_InfoTitle` parameter.<br>
+The title can be written through the `CYD_TITLE` parameter.<br>
 Writing the title will also clear all the text lines.<br>
 The text lines are filled consecutive with each call.<br>
 When the last line is reached the first will be overwritten.<br>
@@ -15,7 +15,7 @@ _Reserved to the [Info-Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Inf
 **Send InfoTitle**
 |Type|Description|
 |:---------|:-----------------------|
-|_InfoTitle, string| Writes the InfoPanel Title and clears all text. |
+|CYD_TITLE, string| Writes the InfoPanel Title and clears all text. |
 
 **Send info text line**
 |Type|Description|
@@ -25,20 +25,14 @@ _Reserved to the [Info-Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Inf
 ### Example:
 
 ```C
-
-void InitPanel() {
-  Panel.send(InfoPanel, 
-
-}
-
 PanelCallback(vp_channel event) { 
   switch (event) {
-    case PanelConnected:
+    case CYD_PanelConnected:
      ...
-     Panel.send(InfoPanel, _InfoTitle, "InfoPanel Example");
-     Panel.send(InfoPanel, "CYD_Panel example Monitor-Info");
-     Panel.send(InfoPanel, "");
-     Panel.send(InfoPanel, "Demonstrating the InfoPanel use.");
+     Panel.send(CYD_InfoPanel, CYD_TITLE, "InfoPanel Example");
+     Panel.send(CYD_InfoPanel, "CYD_Panel example Monitor-Info");
+     Panel.send(CYD_InfoPanel, "");
+     Panel.send(CYD_InfoPanel, "Demonstrating the InfoPanel use.");
      ...
      break;
  
@@ -48,4 +42,5 @@ PanelCallback(vp_channel event) {
 ```
 
 ### See also:
+* [Panel.send()](https://github.com/JaapDanielse/CYD_Panel/wiki/Panel.send()-Function)
 * [Basic Examples Monitor-Info](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples#monitor-info-c)
