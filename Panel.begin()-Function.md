@@ -1,6 +1,6 @@
 **Executing the Panel.begin() function initializes the Panel Library.**<br>
 The Panel.begin() allows to select a layout.<br>
-If omitted _LAYOUT_1 will be selected.<br>
+If omitted CYD_LAYOUT_1 will be selected.<br>
 The Panel.begin function must be executed in the Arduino setup() function.<br>
 
 ### Declaration
@@ -17,7 +17,7 @@ void setup() {
 Alternative with layout selection<br>
 ```C
 void setup() {
-  Panel.begin(_LAYOUT_2); // Initialize the panel communications
+  Panel.begin(CYD_LAYOUT_2); // Initialize the panel communications
 }
 ```
 ### See also
