@@ -5,4 +5,4 @@ V1.0.0 Release notes
 
 - Initial release.
 
-_Arduino IDE 2.3.8 - External Libraries used up to date to 01-05-2026_<br>
+_Arduino IDE 2.3.8 - Used external Libraries are up to date to 01-05-2026_<br>
