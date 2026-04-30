@@ -1,5 +1,5 @@
 **Controls visibility, text, color, background color, range and initial value of sliders on the main panel**
-Depending on the layout the panel has between 3 and 9 sliders: (CYD_Slider_1 .. CYD_Slider_9).<br>
+Depending on the layout the panel has between 3 and 9 sliders: (CYD_Slider_1 - CYD_Slider_9).<br>
 The sliders, in the standard layouts, each overlap two buttons.<br>
 A slider value starts at the left with zero and moves to the set max at the right.<br>
 The maximum value can be set to desired value (default 100).<br>
