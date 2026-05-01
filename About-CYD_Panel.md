@@ -18,7 +18,7 @@ This worked just fine.<br>
 
 Then there was ESPNow. It was there long before but I never did anything with it.<br>
 It occurred to me that it would be great to have the possibility of using the panel as a remote control over another MCU.<br>
-So I figured out how to setup ESPNow to do a broadcast and auto-pair connection from a library to be used on the remote client.<br>
+So I figured out how to setup ESPNow to do a broadcast and auto-pair connection from a library to be used on the remote client.
 This succeeded quite well. So now it is real easy to setup remote control of an experiment without a lot of breadboard wires.<br>
 
 Before releasing the CYD_Panel and CYD_Panel_ESPNow libraries, I went over some of my design choices with my son Tim, who is a professional C++ developer.<br>
