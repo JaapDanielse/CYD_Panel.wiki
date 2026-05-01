@@ -25,7 +25,7 @@ Before releasing the CYD_Panel and CYD_Panel_ESPNow libraries, I went over some 
 He pointed out to me that the way I had defined names for different things are not really OK.<br>
 The choice was to use the namespace and class construction or the standard C-style. This suited me better.<br>
 So I made some adjustments starting all names with CYD_. Most names are in uppercase, which seems to be the standard, but I could not bring myself to
-uppercase all the channel names.<br> 
+uppercase all the channel names. So I left them as they were with CYD_ in front.<br> 
 
 
 
