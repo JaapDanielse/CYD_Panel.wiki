@@ -26,9 +26,14 @@ I managed to get this working on ESP8266 and Arduino Nano ESP32 as well.<br>
 For testing I have a number of Cheap Yellow Displays of the same makeon the panel side.<br>
 On the Panel-Client side I used ESP32C3 Super Mini, ESP32D DevModule, ESP32 D1 mini, Arduino ESP32S3 Nano, ESP8266 D1 Mini and ESP12F DEVKIT V3<br>
 
+<img width="320" alt="IMG20260502204912" src="https://github.com/user-attachments/assets/374768a7-f9f7-48fd-b4c3-4792fe8ba230" /><br>
+_My test collection. The ESP32 D1 mini is missing (tied up in another project)._<br>
+
 On release I test with the latest version of the Arduino IDE and the latest version of the Used libraries.<br>
 My test software is the Q_Panel_Demo example and its ESPNow equivalent which both use most of the available functionality.<br>
 Furthermore I test all of the available examples.<br> 
+
+
 
 ## Next versions
 Having covered the most important functionality I decided to put this on-line.<br>
@@ -44,14 +49,6 @@ I still have some ideas for future versions though:<br>
 
 Please contact me if you favor one of the idea's on the list or have additional ideas.<br>
 
-
-<img width="640" alt="IMG20260502204912" src="https://github.com/user-attachments/assets/8dbee15c-cc4f-4e1c-b30f-b0b77a122d40" />
-
-
-
-
-
-<img width="640" alt="IMG20260502204912" src="https://github.com/user-attachments/assets/374768a7-f9f7-48fd-b4c3-4792fe8ba230" />
 
 
 
