@@ -20,9 +20,19 @@ Then there was ESPNow. It was there long before but I never did anything with it
 It occurred to me that it would be great to have the possibility of using the panel as a remote control over another MCU.<br>
 So I figured out how to setup ESPNow to do a broadcast and auto-pair connection from a library to be used on the remote client.
 This succeeded quite well. So now it is real easy to setup remote control of an experiment without a lot of breadboard wires.<br>
+I managed to get this working on ESP8266 and Arduino Nano ESP32 as well.<br>
+
+## Testing
+For testing I have a number of Cheap Yellow Displays of the same makeon the panel side.<br>
+On the Panel-Client side I used ESP32C3 Super Mini, ESP32D DevModule, ESP32 D1 mini, Arduino ESP32S3 Nano, ESP8266 D1 Mini and ESP12F DEVKIT V3<br>
+
+On release I test with the latest version of the Arduino IDE and the latest version of the Used libraries.<br>
+My test software is the Q_Panel_Demo example and its ESPNow equivalent which both use most of the available functionality.<br>
+Furthermore I test all of the available examples.<br> 
 
 ## Next versions
-Looking at what I have now it is usable but I have some ideas for future versions.
+Having covered the most important functionality I decided to put this on-line.<br>
+I still have some ideas for future versions though:<br>
 
 * Panel Timer(s)
 * Icons
@@ -32,7 +42,7 @@ Looking at what I have now it is usable but I have some ideas for future version
 * Graph Draw 
 * ...
 
-
+Please contact me if you favor one of the idea's on the list or have additional ideas.<br>
 
 
 
