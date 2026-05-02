@@ -21,11 +21,19 @@ It occurred to me that it would be great to have the possibility of using the pa
 So I figured out how to setup ESPNow to do a broadcast and auto-pair connection from a library to be used on the remote client.
 This succeeded quite well. So now it is real easy to setup remote control of an experiment without a lot of breadboard wires.<br>
 
-Before releasing the CYD_Panel and CYD_Panel_ESPNow libraries, I went over some of my design choices with my son Tim, who is a professional C++ developer.<br>
-He pointed out to me that the way I had defined names for different things are not really OK.<br>
-The choice was to use the namespace and class construction or the standard C-style. This suited me better.<br>
-So I made some adjustments starting all names with CYD_. Most names are in uppercase, which seems to be the standard, but I could not bring myself to
-uppercase all the channel names. So I left them as they were with CYD_ in front.<br> 
+## Next versions
+Looking at what I have now it is usable but I have some ideas for future versions.
+
+* Panel Timer(s)
+* Icons
+* User Layout
+* Input screen
+* SD card file handling
+* Graph Draw 
+* ...
+
+
+
 
 
 
