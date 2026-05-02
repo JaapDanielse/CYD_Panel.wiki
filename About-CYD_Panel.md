@@ -45,6 +45,7 @@ I still have some ideas for future versions though:<br>
 Please contact me if you favor one of the idea's on the list or have additional ideas.<br>
 
 
+<img width="640" alt="IMG20260502204912" src="https://github.com/user-attachments/assets/8dbee15c-cc4f-4e1c-b30f-b0b77a122d40" />
 
 
 
