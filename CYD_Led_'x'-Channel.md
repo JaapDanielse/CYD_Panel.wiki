@@ -12,7 +12,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets button visibility|
+|bool| Set visibility true = visible|
 |CYD_COLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
 
 
