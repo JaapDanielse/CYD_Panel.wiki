@@ -14,7 +14,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Sets button visibility|
+|bool|  set visibility. true=visible|
 |string| Sets visible and changes button name text. |
 |CYD_COLOR, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
 |CYD_BACKCOLOR, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes button color. |
