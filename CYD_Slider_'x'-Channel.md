@@ -15,7 +15,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 |Type|Description|
 |:---------|:-----------------------|
 |bool|  Set visibility. true=visible |
-|string| Sets visible and changes slider label text. |
+|string| Changes slider label text and sets visible. |
 |CYD_MAXVALUE, int*| Set maximum value. |
 |int*| Sets slider initial value. |
 |CYD_COLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Sets slider text color |
