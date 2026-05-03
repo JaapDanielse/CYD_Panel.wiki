@@ -16,8 +16,8 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 |:---------|:-----------------------|
 |byte*| value / sets visible|
 |CYD_ROLLING (def.)| select Rolling mode|
-|CYD_STATIC| seletc Static mode|
-|CYD_VALUECOUNT, int**| set number of values |
+|CYD_STATIC| select Static mode (valuecount is reduced to 80 if higher)|
+|CYD_VALUECOUNT, int**| set number of values (Rolling max / 160 Static 80)|
 |CYD_COLOR, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Set graph color|
 |CYD_CLEAR| Clear graph values |
 |bool| graph visibility|
