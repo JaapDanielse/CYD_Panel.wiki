@@ -14,7 +14,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|bool|  set visibility. true=visible |
+|bool|  Set visibility. true=visible |
 |string| Sets visible and changes slider label text. |
 |CYD_MAXVALUE, int*| Sets slider maximum value. |
 |int*| sets slider initial value. |
