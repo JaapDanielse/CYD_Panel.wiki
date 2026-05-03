@@ -86,7 +86,7 @@ You find a simplified version of this on the [Developing](https://github.com/Jaa
 ## Demo and Test
 
 ### Panel_Demo (Q)
-Q_Panel_Demo for questions you may still have.<br>
+Q-Panel_Demo for questions you may still have.<br>
 This Panel Demo was created to have test sketch that uses all available functionality.<br>
 The Panel Demo sketch uses all layouts by switching from one to the next controlled by a button.<br>
 In the code are several "tricks" you can use to control your panel as you desire.<br>
