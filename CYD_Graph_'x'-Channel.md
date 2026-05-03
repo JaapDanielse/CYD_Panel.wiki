@@ -20,7 +20,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 |CYD_VALUECOUNT, int**| set number of values (Rolling max / 160 Static 80)|
 |CYD_COLOR, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Set graph color|
 |CYD_CLEAR| Clear graph values |
-|bool| graph visibility|
+|bool| set visibility. true=visible|
 
 *byte or uint8_t<br>
 **can be int, int16_t or int32_t<br>
