@@ -33,7 +33,7 @@ setup(){
 You can also find this construction in the CYD_Panel_ESPNow/examples in the Q_Panel_demo.ino example.<br>
 
 ### Debugging
-If you have connection problems, i may help to activate the serial output and monitoring what happens in the console.<br>
+If you have connection problems, it may help to activate the serial output and monitoring what happens in the console.<br>
 Adding `Serial.begin(115200);` in `setup();` will show ESPNow connection info and errors on the Arduino IDE console.<br>
 
 **_Example:_**
