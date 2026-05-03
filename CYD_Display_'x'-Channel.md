@@ -20,7 +20,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|void| On display click. |
+|void| When clicked. |
 
 
 
