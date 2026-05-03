@@ -7,7 +7,7 @@ _Reserved to the [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/
 **Send**
 |Type|Description|
 |:---------|:-----------------------|
-|string| Sets visible and changes display text. |
+|string| Changes display text. |
 |CYD_COLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
 |CYD_BACKCOLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes background color. |
 |CYD_FONT, [Font](https://github.com/JaapDanielse/CYD_Panel/wiki/Font)| Changes text size. |
