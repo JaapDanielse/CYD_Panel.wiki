@@ -25,7 +25,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 
 |Type|Description|
 |:---------|:-----------------------|
-|void| When button is clicked. |
+|void| When clicked. |
 
 
 
