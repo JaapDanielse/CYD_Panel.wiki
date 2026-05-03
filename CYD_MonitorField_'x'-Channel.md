@@ -16,7 +16,7 @@ _Reserved to the [Monitor Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|void| When Monitor Field is clicked. |
+|void| When clicked. |
 
 ### Example:
 ```C
