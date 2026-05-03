@@ -43,7 +43,7 @@ setup(){
   Panel.begin();
 }
 ```
-You can also find this construction in the CYD_Panel_ESPNow/examples in the Q_Panel_demo.ino example.
+You can also find this construction in the CYD_Panel_ESPNow/examples in the Q-Panel_demo.ino example.
 
 ### Connection behavior
 When the CYD_Panel is switched on it waits for a connection on the channel set.<br>
