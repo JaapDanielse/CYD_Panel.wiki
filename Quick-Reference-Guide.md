@@ -1,7 +1,7 @@
 **Quick Reference Guide** (4 pages with the most important data)
 [CYD_Panel QuickReference_V1.2.pdf](https://github.com/user-attachments/files/27244431/CYD_Panel.QuickReference_V1.2.pdf)<br>
 Layout configuration design help [CYD_Panel Layout Form.pdf](https://github.com/user-attachments/files/27243630/CYD_Panel.Layout.Form.pdf)<br>
-Both also in ...\Arduino\libraries\CYD_Panel\extras\<br>
+Both also in ...\Arduino\libraries\CYD_Panel\extras\ <br>
 
 <img width="724" height="1024" alt="1777555360141-f6658634-4fa9-42c2-a23b-9cf2b5e96e922_1" src="https://github.com/user-attachments/assets/2c574c23-19da-403b-95d6-51d75f168385" />
 <hr>
