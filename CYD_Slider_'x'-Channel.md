@@ -28,7 +28,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|cydr_int| When slider is moved. |
+|cydr_int| When moved. |
 
 
 ### Example:
