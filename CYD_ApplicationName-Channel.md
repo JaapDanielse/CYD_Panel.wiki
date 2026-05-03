@@ -16,7 +16,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 
 |Type|Description|
 |:---------|:-----------------------|
-|void| When display is clicked. |
+|void| When clicked. |
 
 
 
