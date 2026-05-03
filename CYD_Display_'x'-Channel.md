@@ -10,7 +10,7 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/VirtualPanel/wiki/
 **Send**
 |Type|Description|
 |:---------|:-----------------------|
-|bool| Controls Display visibility. |
+|bool|  set visibility. true=visible |
 |string| Sets visible and changes display text. |
 |CYD_COLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes text color. |
 |CYD_BACKCOLOR, [Color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Changes background color. |
