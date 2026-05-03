@@ -2,7 +2,7 @@
 Overview of the  main panel controls.<br>
 <img width="812" height="419" alt="CYD_Panel Channel Attributes" src="https://github.com/user-attachments/assets/a9484a71-312f-4605-a179-e83dc1005b12" />
 <br>
-Channel names in brown. Numbered channels: first number in blue "to range" between brackets.<br>
+_Overview of Main panel channels and parameters. Channel names in brown._<br>
 
 ### Application Name
 On the panel the ApplicationName can be set to identify the Arduino application running.<br>
