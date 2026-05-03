@@ -14,16 +14,16 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 
 |Type|Description|
 |:---------|:-----------------------|
-|byte*| value / sets visible|
+|byte*| Value / Sets visible|
 |CYD_ROLLING (def.)| select Rolling mode|
 |CYD_STATIC| select Static mode (valuecount is reduced to 80 if higher)|
 |CYD_VALUECOUNT, int**| set number of values (Rolling max / 160 Static 80)|
 |CYD_COLOR, [color](https://github.com/JaapDanielse/CYD_Panel/wiki/Color)| Set graph color|
 |CYD_CLEAR| Clear graph values |
-|bool| set visibility. true=visible|
+|bool| Set visibility. true=visible|
 
 *byte or uint8_t<br>
-**can be int, int16_t or int32_t<br>
+**int, int16_t or int32_t<br>
 
 ### Example:
 
