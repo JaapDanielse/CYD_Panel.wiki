@@ -16,12 +16,14 @@ If you have not, check out this tutorial from Random Nerds : https://randomnerdt
 <img width="270" height="307" alt="image" src="https://github.com/user-attachments/assets/d395c650-7ae6-4eee-bf38-8f1be6fa3539" />
 
 ### Installing the CYD_Panel library
-* Download the ****CYD_Panel**** release zip from the latest release: https://github.com/JaapDanielse/CYD_Panel/releases
+* Download the ****CYD_Panel**** release zip from the latest release:<br>
+ https://github.com/JaapDanielse/CYD_Panel/releases
 * In the Arduino IDE select: Sketch->Include Library->Add .ZIP Library...
 * Select CYD_Panel.zip from your download location.
 
 ### Installing the CYD_Panel_ESPNow library (optional)
-* Download the ****CYD_Panel_ESPNow**** release zip from the latest release: https://github.com/JaapDanielse/CYD_Panel_ESPNow/releases
+* Download the ****CYD_Panel_ESPNow**** release zip from the latest release:<br>
+ https://github.com/JaapDanielse/CYD_Panel_ESPNow/releases
 * In the Arduino IDE select: Sketch->Include Library->Add .ZIP Library...
 * Select CYD_Panel.zip from your download location.
 
