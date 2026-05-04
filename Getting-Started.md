@@ -44,7 +44,7 @@ The User_Setup.h is located directly within the ...\Arduino\libraries\TFT_eSPI\ 
 Open the User_Setup.h.zip and copy the User_Setup.h from the zip file to the TFT_eSPI folder.
 This will prompt you if you want to replace the existing User_Setup.h. Select replace.
 
-## 3 Compile a CYD_panel example
+## 3 Compile a CYD_Panel example
 * In the Arduino IDE select File > Examples and scroll down to CYD_Panel in the "Examples from custom libraries" section.
 * Select CYD_Panel > Q-Panel_Demo. This will load the example sketch.
 * Under tools select Board > ESP32 > ESP32 Dev Module.
@@ -52,10 +52,34 @@ This will prompt you if you want to replace the existing User_Setup.h. Select re
 * Under tools select the com port.
 * Upload the sketch (->)
 
-If all is well you CYD_Panel is uploaded and started on your Cheap Yellow Display.<br>
+If all is well your CYD_Panel is uploaded and started on your Cheap Yellow Display.<br>
 Please play around with the demo to get a feel of what CYD_Panel can do.
 
 Next step is developing your own panel application: 
+
+
+## 4 Compile a CYD_Panel_ESPNow example
+### 4a Load the AA_ESPNow-Connection to the panel.
+* If you have not installed the CYD_Panel_ESPNow library, do so now.
+* In the Arduino IDE select File > Examples and scroll down to CYD_Panel_ESPNow in the "Examples from custom libraries" section.
+* Select CYD_Panel_ESPNow > AA_ESPNow-Connection. This will load the Connection sketch for the CYD_Panel in the IDE.
+* Under tools select Board > ESP32 > ESP32 Dev Module.
+* Connect the Cheap-Yellow-Display to your PC.
+* Under tools select the com port.
+* Upload the sketch (->)
+* The Panel will show it is waiting for a connection.
+
+### 4b Load the Q-ESPN-Panel_Demo to the remote client
+* In the Arduino IDE select File > Examples and scroll down to CYD_Panel_ESPNow in the "Examples from custom libraries" section.
+* Select CYD_Panel_ESPNow > Q-ESPN-Pannel_Demo. This will load the Connection sketch for the Panel-client in the IDE.
+* Under tools select the board you are using as panel-client:  Board > ESP32 > ??.
+* Connect the Panel-Client board to your PC.
+* Under tools select the com port.
+* Upload the sketch (->)
+
+If all is well your Panel-Client is uploaded and paired with the Cheap Yellow Display.<br>
+
+Next step is developing your own remote panel application: 
 
 ### See also: 
 * [Developing](https://github.com/JaapDanielse/CYD_Panel/wiki/Developing)<br>
