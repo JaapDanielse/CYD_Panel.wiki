@@ -58,7 +58,7 @@ Please play around with the demo to get a feel of what CYD_Panel can do.
 Next step is developing your own panel application: 
 
 
-## 4 Compile a CYD_Panel_ESPNow example
+## 4 Compile a CYD_Panel_ESPNow example (optional)
 ### 4a Load the AA_ESPNow-Connection to the panel.
 * If you have not installed the CYD_Panel_ESPNow library, do so now.
 * In the Arduino IDE select File > Examples and scroll down to CYD_Panel_ESPNow in the "Examples from custom libraries" section.
