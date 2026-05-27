@@ -4,7 +4,7 @@
 # Cheap Yellow Display (remote) Experiment Control Panel
 **Current release: _CYD_Panel V1.0.0 (April 2026)_** See: 
 
-[Getting Started](https://github.com/JaapDanielse/VirtualPanel/wiki/Developing#getting-started)<br>
+[Getting Started](https://github.com/JaapDanielse/CYD_Panel/wiki/Getting-Started))<br>
 
 CYD_Panel a Cheap Yellow Display UI toolbox for experiment control and display.<br>
 It is a quick and dirty user interface for experiments and prototyping, avoiding breadboard wiring to setup basic controls and display.<br>
