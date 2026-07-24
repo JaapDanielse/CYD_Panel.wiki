@@ -60,11 +60,13 @@ This prevents (most) unwanted connections when working with multiple pannels.<br
 
 ### Testing
 The CYD_Panel_ESPNow software has been tested on:
+
 * ESP WROOM 32
 * ESP32 C3 Super Mini
 * Arduino Nano ESP32
 * ESP8266 D1 Mini
 * ESP8266 12F Devkit
+
 If you have used the software on another ESP32 type I would be grateful if you let me know how it went. And of course if you find problems with it too!
 
 
