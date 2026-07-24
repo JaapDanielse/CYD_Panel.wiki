@@ -49,8 +49,6 @@ NOTE!<br>
 When working with ESP32 and WiFi I found that information on channel and station setup on ESP32 is (sometimes?) retained over software changes.
 When this happens try setting "Erase All Flash Before Sketch Upload" to"Enabled". You will find this setting under tools after selecting the correct board.<br>
 
-
-
 ### Connection behavior
 When the CYD_Panel is switched on it waits for a connection on the channel set.<br>
 When the client is started sends a pairing request.<br>
@@ -59,6 +57,10 @@ The Panel and client are now paired.<br>
 The panel will only connect with this client until it is reset.<br>
 The paired client may be reset or reloaded and will reconnect directly after boot.<br>
 This prevents (most) unwanted connections when working with multiple pannels.<br>
+
+### Testing
+The CYD_Panel_ESPNow software has been tested on ESP WROOM 32, ESP32 C3 Super Mini, Arduino Nano ESP32, ESP8266 D1 Mini, ESP8266 12F Devkit.<br>
+If you have used the software on another ESP32 type I would be grateful if you let me know how it went. And of course if you find problems with it too!
 
 
 
