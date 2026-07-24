@@ -45,6 +45,12 @@ setup(){
 ```
 You can also find this construction in the CYD_Panel_ESPNow/examples in the Q-Panel_demo.ino example.
 
+NOTE!<br>
+When working with ESP32 and WiFi I found that information on channel and station setup on ESP32 is (somtimes?) retained over software changes.<br>
+When this happens try setting "Erase All Flash Before Sketch Upload" to"Enabled". You will find this setting under tools after selecting the correct board.<br>
+
+
+
 ### Connection behavior
 When the CYD_Panel is switched on it waits for a connection on the channel set.<br>
 When the client is started sends a pairing request.<br>
@@ -53,4 +59,6 @@ The Panel and client are now paired.<br>
 The panel will only connect with this client until it is reset.<br>
 The paired client may be reset or reloaded and will reconnect directly after boot.<br>
 This prevents (most) unwanted connections when working with multiple pannels.<br>
+
+
 
