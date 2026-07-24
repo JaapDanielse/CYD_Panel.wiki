@@ -46,7 +46,7 @@ setup(){
 You can also find this construction in the CYD_Panel_ESPNow/examples in the Q-Panel_demo.ino example.
 
 NOTE!<br>
-When working with ESP32 and WiFi I found that information on channel and station setup on ESP32 is (somtimes?) retained over software changes.<br>
+When working with ESP32 and WiFi I found that information on channel and station setup on ESP32 is (sometimes?) retained over software changes.
 When this happens try setting "Erase All Flash Before Sketch Upload" to"Enabled". You will find this setting under tools after selecting the correct board.<br>
 
 
