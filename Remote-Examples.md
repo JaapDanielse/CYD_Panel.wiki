@@ -81,11 +81,9 @@ use complex calculation methods.<br>
 The function of the - (minus) as both operation and as sign was a bit of a challenge.<br>
 But it was fun to make!<br>
 
-### Blink remote-Led
-
-
-
-
+### Blink remote-Led (G)
+Blink the built-in led of the remote controller.<br>
+Be aware that the pin used for the remote led is not always the same.<br>
 
 <hr>
 
