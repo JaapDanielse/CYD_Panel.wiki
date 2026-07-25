@@ -11,10 +11,3 @@ Both also in ...\Arduino\libraries\CYD_Panel\extras\ <br>
 <hr>
 <img width="724" height="1024" alt="1784972423447-447783a8-a4d3-4aef-b901-7c81d02475725_4" src="https://github.com/user-attachments/assets/67989b41-1068-43d5-9e1d-2c0169b1e6a2" />
 
-
-
-
-
-
-
-
