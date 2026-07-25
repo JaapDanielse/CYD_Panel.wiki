@@ -35,6 +35,7 @@
 * Remote Control
   * [CYD_Panel_ESPNow](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Panel_ESPNow-Library)
   * [Remote Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Remote-Examples)
+  * [CYD ESPN Release Notes](https://github.com/JaapDanielse/CYD_Panel/wiki/CYD_Panel_ESPNow-Release-Notes)
 * Miscellaneous
   * [Release Notes](https://github.com/JaapDanielse/CYD_Panel/wiki/ReleaseNotes)
   * [About](https://github.com/JaapDanielse/CYD_Panel/wiki/About-CYD_Panel)
