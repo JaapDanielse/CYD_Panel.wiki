@@ -1,4 +1,3 @@
-## Remote 
 Almost the same set of examples as [Basic Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples) but now remotely controlled.<br> 
 The example files have prefix containing -ESPN- (e.g. A-ESPN-Button) to indicate their remote purpose.<br>
 The difference is (in most cases) only the inclusion of the CYD_Panel_ESPNow library.<br>
