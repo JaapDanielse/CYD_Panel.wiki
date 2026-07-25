@@ -32,7 +32,9 @@
   * [PanelCallback()](https://github.com/JaapDanielse/CYD_Panel/wiki/PanelCallback()-Function)
 * Examples
   * [Basic Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Basic-Examples)
-* [Remote Control](https://github.com/JaapDanielse/CYD_Panel/wiki/Remote-Control)
+* Remote Control
+  * [CYD_Panel_ESPNow](https://github.com/JaapDanielse/CYD_Panel/wiki/Remote-Control)
+  * [Remote Examples](https://github.com/JaapDanielse/CYD_Panel/wiki/Remote-Examples)
 * Miscellaneous
   * [Release Notes](https://github.com/JaapDanielse/CYD_Panel/wiki/ReleaseNotes)
   * [About](https://github.com/JaapDanielse/CYD_Panel/wiki/About-CYD_Panel)
