@@ -31,18 +31,18 @@ _Reserved to the [Main Panel](https://github.com/JaapDanielse/CYD_Panel/wiki/Mai
 void loop()
 {
   ...
-  Panel.send(Graph_1, (uint8_t) random(0,256));
+  Panel.send(CYD_Graph_1, (uint8_t) random(0,256));
   ...
 }
 
-PanelCallback(vp_channel event) 
+PanelCallback(CYD_channel event) 
 { 
   switch (event) 
   { 
     case PanelConnected:
       ...
-      Panel.send(Graph_1, CYD_MAXVALUE, 60); 
-      Panel.send(Graph_1, CYD_COLOR, CYD_RED); 
+      Panel.send(CYD_Graph_1, CYD_MAXVALUE, 60); 
+      Panel.send(CYD_Graph_1, CYD_COLOR, CYD_RED); 
       ...
       break;
     ...
