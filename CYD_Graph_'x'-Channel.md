@@ -41,8 +41,8 @@ PanelCallback(vp_channel event)
   { 
     case PanelConnected:
       ...
-      Panel.send(Graph_1, _MaxValue, 60); 
-      Panel.send(Graph_1, _Color, _RED); 
+      Panel.send(Graph_1, CYD_MAXVALUE, 60); 
+      Panel.send(Graph_1, CYD_COLOR, CYD_RED); 
       ...
       break;
     ...
